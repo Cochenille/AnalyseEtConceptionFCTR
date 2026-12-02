@@ -33,18 +33,11 @@ Le **retour sur le Lab 10** aura lieu au début de la séance 11.
 
 Dans le chat, une équipe à la fois : **la réponse de Mélanie qui change le plus votre proposition** (Lab 09, partie 3), en une phrase.
 
-Les pièges d'une rencontre avec un client, et ce qu'on fera la prochaine fois :
-
-| La question ressemblait à… | Ce qui s'est passé | La prochaine fois |
-|:--|:--|:--|
-| Du jargon (« une synchro par API », « un CMS ») | « Qu'est-ce que ça change pour moi ? » | Dire ce que ça change pour elle, dans ses mots |
-| Une solution déjà choisie (« Êtes-vous d'accord pour… ? ») | « C'est vous les experts. » | Poser la question du besoin; le choix va dans la proposition |
-| Une question sans décision (« Aimez-vous le bleu ? ») | « Ben… oui ? » | Une question, une décision |
-| Deux questions en une | Seule la première a eu une réponse | Une question à la fois |
+Ce qu'on retient pour la prochaine rencontre : le jargon (« une synchro par API ») amène un « Qu'est-ce que ça change pour moi ? », alors dites plutôt ce que ça change pour elle, dans ses mots. Une solution déjà choisie (« Êtes-vous d'accord pour… ? ») amène un « C'est vous les experts » : posez la question du besoin, le choix va dans la proposition. Enfin, une question, une décision : « Aimez-vous le bleu ? » n'en tranche aucune, et deux questions en une n'obtiennent qu'une seule réponse.
 
 <div class="bg-slate-50 border border-slate-200 text-slate-900 rounded-lg p-4 mb-5">
 <strong>Ce que Mélanie retient, ses mots à la fin de la rencontre.</strong> « Le 1<sup>er</sup> mars, je veux qu'on puisse réserver et payer en ligne, en français et en anglais, sans doubles réservations avec Viator. La décharge doit être prête avant le 1<sup>er</sup> juin. Et je veux savoir combien ça me coûte par année, en un chiffre. »<br>
-Sa dernière phrase, c'est le retour suivant. Les deux premières, ce sont les récits de ce soir.
+Le coût par année, c'est le devis du Lab 08 : on le reprend juste après, ligne par ligne. La réservation en ligne et la décharge, ce sont les récits qu'on écrit ce soir.
 </div>
 
 ---
@@ -54,7 +47,7 @@ Sa dernière phrase, c'est le retour suivant. Les deux premières, ce sont les r
 Toutes les équipes ont trouvé la partie 3 difficile, et c'est normal : chaque ligne du devis vient d'un endroit différent. On la reprend ensemble, ligne par ligne. **Ouvrez votre fiche du Lab 08 et les <a href="./../../fiches/eval2-tableaux-communs.docx" download>tableaux de comparaison communs</a>.** Après chaque ligne montrée, vous remplissez la vôtre.
 
 <div class="bg-yellow-50 border border-yellow-200 text-yellow-900 rounded-lg p-4 mb-5">
-<strong>La ligne grisée de la fiche était un exemple inventé.</strong> « 2 600 réservations × 80 $ × 2 % » montrait la forme du calcul, pas les chiffres d'Aventure Saint-Maurice. Pour la commission, partez de <strong>216 000 $ par année</strong> : 1 800 réservations payées en ligne (7 sur 10) × 120 $ en moyenne, le montant confirmé par Mélanie le 25 novembre.
+<strong>La ligne grisée de la fiche était un exemple inventé.</strong> « 2 600 réservations × 80 $ × 2 % » montrait la forme du calcul, pas les chiffres d'Aventure Saint-Maurice. Pour calculer la commission (le pourcentage que l'outil de réservation prend sur chaque réservation payée en ligne), partez des ventes en ligne, soit <strong>216 000 $ par année</strong> : 1 800 réservations payées en ligne (7 sur 10) × 120 $ en moyenne, le montant confirmé par Mélanie le 25 novembre.
 </div>
 
 ### Où trouver chaque chiffre
@@ -66,13 +59,13 @@ Toutes les équipes ont trouvé la partie 3 difficile, et c'est normal : chaque 
 | **Abonnement** (une ligne par outil choisi, Q1 à Q5) | Tableaux communs : « Forfait retenu pour le calcul », puis la puce de votre outil sous « Le calcul du coût sur trois ans » | le coût par année est déjà écrit sous le tableau; sinon, coût sur 3 ans ÷ 3 | Chaque année |
 | **Commission** (seulement si votre outil Q1 prend un pourcentage) | Tableaux communs Q1 : Rezgo 4,9 %, Bókun 1,5 %, Rezdy 3 % | 216 000 $ × le pourcentage | Chaque année |
 | **Nom de domaine et courriel** | La rencontre avec Mélanie | domaine : environ 25 $ par année; Google Workspace : environ 350 $, déjà payé et gardé | Chaque année |
-| **Entretien** (ajoutez la ligne) | Votre hypothèse, à écrire | heures par année × 75 $ | Chaque année |
+| **Total** | Les lignes au-dessus | la somme de chaque colonne | Chaque année |
 
 Une ligne pour chaque outil choisi : ajoutez des rangées au tableau de la fiche si vous en manquez. Un outil inclus dans un autre (Wix Video dans le forfait Wix) s'écrit quand même, à 0 $, pour que Mélanie voie qu'il n'a pas été oublié.
 
 ### Le devis de démonstration
 
-Une combinaison prise **pour montrer les calculs**, pas une recommandation : Bókun a un abonnement **et** une commission, et Simple Waiver change de forfait selon la saison. Vos choix viennent de votre section 2.2. On suppose ici un total de 160 heures à la partie 1.
+Une combinaison prise **pour montrer les calculs**, pas une recommandation : Bókun a un abonnement **et** une commission, et Simple Waiver change de forfait selon la saison. Vous, vous prenez les outils choisis par votre équipe. On suppose ici un total de 160 heures à la partie 1.
 
 | Quel élément ? | Quel calcul ? | Année 1 | Année 2 | Année 3 |
 |:--|:--|--:|--:|--:|
@@ -85,42 +78,19 @@ Une combinaison prise **pour montrer les calculs**, pas une recommandation : Bó
 | Commission : Bókun | 216 000 $ × 1,5 % | 3 240 $ | 3 240 $ | 3 240 $ |
 | Nom de domaine | ce que paie Mélanie aujourd'hui | 25 $ | 25 $ | 25 $ |
 | Courriel : Google Workspace | déjà payé, ne change pas | (350 $) | (350 $) | (350 $) |
-| Entretien | hypothèse : 4 h par année × 75 $ | 300 $ | 300 $ | 300 $ |
-| **Total** | Google Workspace entre parenthèses : nommé, pas compté | **17 574 $** | **5 566 $** | **5 566 $** |
+| **Total** | Google Workspace entre parenthèses : nommé, pas compté | **17 274 $** | **5 266 $** | **5 266 $** |
 
-Total sur trois ans : 17 574 $ + 5 566 $ + 5 566 $ = **28 706 $**.
+Le total de l'année 2 répond à la question de Mélanie, « combien ça me coûte par année » : **environ 5 300 $** dans la démonstration, dont 3 240 $ de commission qui suivent les ventes.
 
-### Les trois comparaisons
+**Dans le chat :** votre total de l'année 2 ?
 
-On ne compare pas le total sur trois ans au budget : chaque budget se compare à une sorte de coût.
-
-<FigureTroisComparaisons />
-
-| Comparé à… | Ce qu'on compare | Nos coûts | L'écart |
-|:--|:--|--:|:--|
-| Le budget de base : 8 000 $ | les **coûts uniques** (construction + autres coûts uniques) | 12 008 $ | 4 008 $ de plus : il faut la section 6.4 |
-| Le budget avec la subvention : 13 000 $ | les **coûts uniques** | 12 008 $ | 992 $ de moins : ça entre, si la MRC dit oui |
-| Ce que paie l'entreprise aujourd'hui : 312 $ (Wix) + 25 $ (domaine) = 337 $ | les **coûts annuels** | 5 566 $ | 5 229 $ de plus chaque année |
-| Le plafond de Mélanie : 1 500 $ par année | les **abonnements** seulement (la commission à part : « si je vends, je paie ») | 811 $ + 662 $ + 528 $ = 2 001 $ | 501 $ de plus : à dire à Mélanie, ou à régler en 6.4 |
-
-Mélanie l'a dit à la rencontre : « Combien je vais payer par année, au total ? » La réponse de la démonstration : **environ 5 600 $ par année**, dont 3 240 $ de commission qui suivent les ventes. C'est la phrase qui doit être dans votre section 6.2, et dans le résumé.
-
-**Dans le chat :** votre total annuel, comparé aux 337 $ d'aujourd'hui ?
-
-### Avant de remettre : les cinq erreurs les plus fréquentes
+### Avant de remettre votre fiche
 
 <ul class="checklist">
   <li><label><input type="checkbox"><span class="check-text">Aucun montant en dollars américains : tout est converti à 1,38</span></label></li>
   <li><label><input type="checkbox"><span class="check-text">La commission part de 216 000 $ (ou de 9 000 participants si l'outil facture au participant), pas de la ligne d'exemple de la fiche</span></label></li>
-  <li><label><input type="checkbox"><span class="check-text">Les budgets de 8 000 $ et de 13 000 $ sont comparés aux coûts uniques, pas au total sur trois ans</span></label></li>
-  <li><label><input type="checkbox"><span class="check-text">Le devis dit ce que Mélanie cesse de payer (le forfait Wix actuel de 312 $)</span></label></li>
   <li><label><input type="checkbox"><span class="check-text">Chaque ligne a son calcul écrit : on peut le refaire sans vous demander d'où vient le chiffre</span></label></li>
 </ul>
-
-<div class="bg-slate-50 border border-slate-200 text-slate-900 rounded-lg p-4 mb-5">
-<strong>À retenir.</strong> Les coûts uniques se comparent au budget; les coûts annuels, à ce que Mélanie paie aujourd'hui. Les deux se disent en un chiffre.<br>
-<strong>Où ça va.</strong> Évaluation 2, sections 6.1 (coûts uniques), 6.2 (coûts annuels) et 6.3 (le total et les comparaisons). Votre fiche corrigée devient ces trois sections.
-</div>
 
 ## Vos questions sur l'évaluation 2
 
