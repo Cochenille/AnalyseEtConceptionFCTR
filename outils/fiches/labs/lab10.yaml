@@ -1,0 +1,114 @@
+# Lab 10 — La liste de travail de l'équipe (séance 10, 2 décembre 2026)
+# python outils/fiches/generer_fiche.py outils/fiches/labs/lab10.yaml
+
+numero: 10
+fichier: lab10-fiche-recits.docx
+titre: "La liste de travail de l'équipe"
+contexte: "Mandat Aventure Saint-Maurice · Prépare les séances 11 et 12 · Travail formatif en équipe"
+objectif: "écrire chacun cinq récits utilisateurs, puis bâtir ensemble la liste de travail de l'équipe : tous les récits du projet, sans doublons, chacun vérifiable."
+regle: "un récit, c'est une personne précise, une seule action, sans outil nommé, et une raison qui n'est pas l'action répétée."
+
+parties:
+  - titre: "Chacun ses cinq récits"
+    duree: "15 min, chacun de son côté"
+    a_faire: "chaque personne de l'équipe écrit 5 récits, seule, sans regarder ceux des autres. Utilisez au moins 3 profils différents."
+    besoin: "votre compte rendu de la rencontre (Lab 09, liste D) et les six profils de la séance 10 : le parent, le responsable de groupe, le touriste anglophone, la gérante, la préposée à l'accueil, le guide."
+    blocs:
+      - type: liste
+        rangees: 15
+        hauteur: 0.5
+        colonnes:
+          - { titre: "Qui l'écrit ?", aide: "vos initiales", largeur: 0.9 }
+          - { titre: "En tant que…", aide: "un des six profils", largeur: 1.7 }
+          - { titre: "je veux…", aide: "une seule action, sans outil", largeur: 3.5 }
+          - { titre: "afin de…", aide: "le besoin, autre chose que l'action", largeur: 3.1 }
+        exemple:
+          - "K. B."
+          - "parent"
+          - "signer une seule fois la décharge pour tous mes enfants"
+          - "ne pas remplir trois fois les mêmes informations"
+    cochez:
+      - "Chaque personne a écrit 5 récits (une équipe de deux laisse 5 rangées vides)"
+      - "Aucun récit ne commence par « En tant qu'utilisateur » ou « En tant que client »"
+
+  - titre: "La liste de travail de l'équipe"
+    duree: "30 min, en équipe"
+    a_faire: "mettez vos récits en commun : retirez les doublons, coupez ceux qui sont trop gros, et gardez de 8 à 12 récits, chacun avec sa source et sa phrase « Vérifiable si… »."
+    besoin: "la partie 1 de cette fiche et votre compte rendu du Lab 09 (les numéros D1, D2…)."
+    blocs:
+      - type: liste
+        prefixe: U
+        rangees: 12
+        hauteur: 0.55
+        colonnes:
+          - { titre: "En tant que…", largeur: 1.4 }
+          - { titre: "je veux…", largeur: 2.5 }
+          - { titre: "afin de…", largeur: 2.1 }
+          - { titre: "D'où vient-il ?", aide: "D3 du Lab 09, ou document du mandat", largeur: 1.3 }
+          - { titre: "Vérifiable si…", aide: "un chiffre ou un oui/non", largeur: 1.6 }
+        exemple:
+          - "préposée à l'accueil"
+          - "prévenir d'un seul coup tous les clients d'un départ annulé"
+          - "ne plus passer l'après-midi au téléphone un jour d'orage"
+          - "D4 (Lab 09)"
+          - "Les 12 clients reçoivent un texto en moins de 5 min"
+      - type: texte
+        consigne: "Les doublons : quels récits avez-vous fusionnés, et lequel avez-vous coupé en plusieurs ? En deux ou trois lignes, avec leurs numéros de la partie 1 (par exemple : rangées 2 et 7 → U3)."
+        lignes: 3
+    cochez:
+      - "Au moins 4 profils différents, dont au moins un de l'équipe (gérante, préposée à l'accueil ou guide)"
+      - "Les deux priorités du 1er mars ont leurs récits : réserver et payer en ligne, et les places à jour avec Viator"
+      - "Chaque récit passe les cinq questions de la séance 10 (trop gros, utilité, vérifiable, flou, solution)"
+      - "Chaque récit a sa source et sa phrase « Vérifiable si… »"
+
+  - titre: "Réécrire les récits de Mélanie"
+    duree: "20 min, en équipe"
+    a_faire: "pour chacun des 8 récits de Mélanie, notez son défaut principal. Réécrivez-en ensuite 4, dont au moins un trop gros (il devient plusieurs récits) et un qui impose une solution."
+    besoin: "vos réponses copiées de l'activité 1 de la séance 10 (le défaut et la piste pour réécrire)."
+    blocs:
+      - type: liste
+        rangees:
+          - "En tant que propriétaire, je veux gérer les réservations, les décharges et les cartes-cadeaux en ligne, afin de sauver du temps."
+          - "En tant que gérante, je veux une synchronisation par API avec Viator, afin d'éviter les doubles réservations."
+          - "En tant qu'utilisateur, je veux voir les informations importantes, afin de bien préparer ma sortie."
+          - "En tant que parent, je veux signer la décharge en ligne, afin que la décharge soit signée."
+          - "En tant que touriste anglophone, je veux un beau site moderne, afin d'avoir confiance avant de payer."
+          - "En tant que guide, je veux une application sur mon téléphone, afin de voir ma liste au quai."
+          - "En tant que touriste, je veux que tout le site soit en anglais et pouvoir réserver, payer, signer la décharge et recevoir un rappel, afin de venir chez vous."
+          - "En tant que gérante, je veux modifier le site facilement, afin de ne plus dépendre du neveu."
+        hauteur: 0.6
+        colonnes:
+          - { titre: "Le récit de Mélanie", largeur: 3.6 }
+          - { titre: "Quel défaut ?", aide: "le principal, parmi les cinq", largeur: 1.4 }
+          - { titre: "Votre réécriture", aide: "4 récits au choix; un récit trop gros en donne plusieurs", largeur: 4.5 }
+    cochez:
+      - "Les 8 défauts sont notés, et 4 récits sont réécrits"
+      - "Chaque réécriture passe les cinq questions; si elle manque à votre liste de la partie 2, ajoutez-la"
+
+  - titre: "Préparer le retour"
+    duree: "5 min, à la fin de la soirée"
+    a_faire: "choisissez le récit de votre liste qui a été le plus difficile à écrire. Vous le lirez au début de la séance 11."
+    blocs:
+      - type: texte
+        consigne: "Le récit (son numéro U), et ce qui était difficile, en deux phrases."
+        lignes: 2
+    cochez:
+      - "La fiche est déposée dans l'équipe Teams du cours, ce soir"
+
+aide:
+  - titre: "Les cinq questions à poser à chaque récit"
+    points:
+      - "Trop gros : contient-il plusieurs actions, ou tout un pan du site ? Signes : plusieurs « et », « gérer », « tout ». On le coupe."
+      - "Sans utilité claire : le « afin de » dit-il autre chose que le « je veux » ?"
+      - "Impossible à vérifier : peut-on répondre par oui ou par non, « c'est fait » ? Signes : facile, simple, rapide, beau, moderne."
+      - "Flou : sait-on pour qui, et de quoi on parle ? Signes : utilisateur, client, les informations."
+      - "Impose une solution : nomme-t-il un outil ou une technique ? Signes : un nom d'outil, application, API."
+  - titre: "Deux récits, ou un doublon ?"
+    texte: "Même profil et même « afin de » : c'est un doublon. Gardez le mieux écrit, ou fusionnez-les. Même action, mais pour deux profils différents (le parent et Karine annulent tous les deux) : ce sont deux récits, gardez les deux."
+  - titre: "D'où viennent les récits ?"
+    points:
+      - "Les réponses de Mélanie notées D dans votre compte rendu du Lab 09. Une réponse notée A (à éclaircir) peut donner un récit, mais sa phrase « Vérifiable si… » attendra la réponse."
+      - "Les trois documents du mandat, surtout les notes de la première rencontre (document 2)."
+      - "Une qualité (la vitesse, l'accessibilité, le téléphone) n'est pas un récit à elle seule : elle se vérifie sur tous les récits. Le kayak adapté, lui, peut avoir son récit : « En tant que personne qui utilise un lecteur d'écran, je veux… »."
+  - titre: "Où va cette liste ?"
+    texte: "Gardez-la : à la séance 11, on suit pas à pas le parcours d'un client à partir de vos récits. À la séance 12, on les classe par importance pour décider du minimum à livrer le 1er mars."

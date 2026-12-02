@@ -100,6 +100,10 @@ export default withMermaid(defineConfig({
 								text: "Séance 9 — La rencontre avec la cliente",
 								link: "/modules/02-conception/09-rencontre-avec-la-cliente",
 							},
+							{
+								text: "Séance 10 — Écrire des récits utilisateurs",
+								link: "/modules/02-conception/10-ecrire-des-recits",
+							},
 						],
 					},
 				],
@@ -117,6 +121,7 @@ export default withMermaid(defineConfig({
 					{ text: "Lab 07 — Alléger les médias", link: "/labs/lab07-alleger-les-medias" },
 					{ text: "Lab 08 — Estimer et chiffrer", link: "/labs/lab08-estimer-et-chiffrer" },
 					{ text: "Lab 09 — La rencontre avec Mélanie", link: "/labs/lab09-rencontre-avec-melanie" },
+					{ text: "Lab 10 — La liste de travail", link: "/labs/lab10-liste-de-travail" },
 				],
 			},
 			{

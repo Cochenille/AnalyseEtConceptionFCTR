@@ -48,6 +48,11 @@ import FigureUnePhraseDeuxProjets from "./components/FigureUnePhraseDeuxProjets.
 import FigureTroisSortes from "./components/FigureTroisSortes.vue"
 import FigureRecit from "./components/FigureRecit.vue"
 import FigureDeLaQuestionAuRapport from "./components/FigureDeLaQuestionAuRapport.vue"
+import FigureTroisComparaisons from "./components/FigureTroisComparaisons.vue"
+import FigureProfils from "./components/FigureProfils.vue"
+import FigureDeLaReponseAuRecit from "./components/FigureDeLaReponseAuRecit.vue"
+import FigureCinqDefauts from "./components/FigureCinqDefauts.vue"
+import RecitsDeMelanie from "./components/RecitsDeMelanie.vue"
 
 
 export default {
@@ -104,6 +109,11 @@ export default {
     app.component("FigureTroisSortes", FigureTroisSortes);
     app.component("FigureRecit", FigureRecit);
     app.component("FigureDeLaQuestionAuRapport", FigureDeLaQuestionAuRapport);
+    app.component("FigureTroisComparaisons", FigureTroisComparaisons);
+    app.component("FigureProfils", FigureProfils);
+    app.component("FigureDeLaReponseAuRecit", FigureDeLaReponseAuRecit);
+    app.component("FigureCinqDefauts", FigureCinqDefauts);
+    app.component("RecitsDeMelanie", RecitsDeMelanie);
   }
 }
 
