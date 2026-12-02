@@ -1,6 +1,6 @@
 <script setup lang="ts">
 // Séance 10, étape 2 : d'une réponse de Mélanie (compte rendu, liste D) à un ou plusieurs récits,
-// chacun avec une phrase « Vérifiable si… ». Une réponse peut donner des récits pour des personnes différentes.
+// chacun avec son critère d'acceptation. Une réponse peut donner des récits pour des personnes différentes.
 type Recit = { qui: string; quoi: string; pourquoi: string; verif: string };
 type Exemple = { code: string; reponse: string; recits: Recit[] };
 
@@ -8,7 +8,7 @@ const EXEMPLES: Exemple[] = [
   {
     code: "D",
     reponse:
-      "Quand c'est nous qui annulons, le client choisit : remboursement complet ou report. Et je veux prévenir tout le départ d'un coup, par texto.",
+      "Quand c'est nous autres qui annulent, c'est le client qui choisit : on le rembourse au complet, ou on le change de date. Pis je veux être capable de texter tout le monde du départ en même temps.",
     recits: [
       {
         qui: "préposée à l'accueil",
@@ -26,7 +26,7 @@ const EXEMPLES: Exemple[] = [
   },
   {
     code: "D",
-    reponse: "Un parent signe pour tous ses enfants d'un coup. Les mineurs, c'est à peu près 25 % de nos clients.",
+    reponse: "Un parent, faut qu'il puisse signer pour tous ses enfants en même temps. Les jeunes, c'est à peu près le quart de notre monde.",
     recits: [
       {
         qui: "parent",
@@ -54,13 +54,13 @@ const EXEMPLES: Exemple[] = [
             <span class="is-quoi"><b>je veux</b> {{ r.quoi }},</span>
             <span class="is-pourquoi"><b>afin de</b> {{ r.pourquoi }}.</span>
           </p>
-          <p class="rr-verif"><span>✓ Vérifiable si</span> {{ r.verif }}</p>
+          <p class="rr-verif"><span>✓ Critère d'acceptation :</span> {{ r.verif }}</p>
         </div>
       </div>
     </div>
     <figcaption>
       <strong>Une réponse, un ou plusieurs récits, une personne chacun.</strong> La décision de Mélanie (le texto, le
-      choix laissé au client) ne disparaît pas : elle passe dans le « vérifiable si ». C'est là qu'on voit si le site
+      choix laissé au client) ne disparaît pas : elle passe dans le critère d'acceptation. C'est là qu'on voit si le site
       fait vraiment ce qu'elle a décidé.
     </figcaption>
   </figure>

@@ -1,5 +1,7 @@
 <script setup lang="ts">
 // Séance 9, étape 2 : l'anatomie d'un récit utilisateur, deux exemples et un contre-exemple.
+// Reprise en rappel à la séance 10, avec sa propre légende.
+defineProps<{ legende?: string }>();
 const PARTIES = [
   { cle: "qui", mot: "En tant que", role: "Qui ?", regle: "Une personne précise, pas « l'utilisateur »" },
   { cle: "quoi", mot: "je veux", role: "Quoi ?", regle: "Une action, sans nommer d'outil" },
@@ -36,7 +38,8 @@ const MANQUES = ["Personne", "Aucune raison", "Impose déjà un outil"];
       <span v-for="m in MANQUES" :key="m" class="rc-manque">✕ {{ m }}</span>
     </div>
 
-    <figcaption>
+    <figcaption v-if="legende">{{ legende }}</figcaption>
+    <figcaption v-else>
       <strong>Ce soir, on apprend à reconnaître un récit.</strong> On les écrira à la séance 10, à partir des réponses de Mélanie.
     </figcaption>
   </figure>

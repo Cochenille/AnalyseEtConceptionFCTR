@@ -17,13 +17,14 @@ Deux retours d'abord, puis la matière en grand groupe, puis le **Lab 10** en é
 1. Retour sur le Lab 09
 2. Retour sur le Lab 08 : le devis, ligne par ligne
 3. Vos questions sur l'évaluation 2
-4. Étape 1 — Pour qui ? Les profils d'utilisateurs
-5. Étape 2 — De la réponse de Mélanie au récit
-6. Étape 3 — Les cinq défauts d'un récit
-7. Activité 1 — Les huit récits de Mélanie
-8. Consignes du Lab 10 et à faire à la maison
-9. Pause
-10. [Lab 10 — La liste de travail de l'équipe](./../../labs/lab10-liste-de-travail), en équipe, jusqu'à la fin de la soirée
+4. Rappel — Qu'est-ce qu'un récit utilisateur ?
+5. Étape 1 — Pour qui ? Les profils d'utilisateurs
+6. Étape 2 — De la réponse de Mélanie au récit
+7. Étape 3 — Les cinq défauts d'un récit
+8. Activité 1 — Les huit récits de Mélanie
+9. Consignes du Lab 10 et à faire à la maison
+10. Pause
+11. [Lab 10 — La liste de travail de l'équipe](./../../labs/lab10-liste-de-travail), en équipe, jusqu'à la fin de la soirée
 
 Le **retour sur le Lab 10** aura lieu au début de la séance 11.
 
@@ -36,7 +37,7 @@ Dans le chat, une équipe à la fois : **la réponse de Mélanie qui change le p
 Ce qu'on retient pour la prochaine rencontre : le jargon (« une synchro par API ») amène un « Qu'est-ce que ça change pour moi ? », alors dites plutôt ce que ça change pour elle, dans ses mots. Une solution déjà choisie (« Êtes-vous d'accord pour… ? ») amène un « C'est vous les experts » : posez la question du besoin, le choix va dans la proposition. Enfin, une question, une décision : « Aimez-vous le bleu ? » n'en tranche aucune, et deux questions en une n'obtiennent qu'une seule réponse.
 
 <div class="bg-slate-50 border border-slate-200 text-slate-900 rounded-lg p-4 mb-5">
-<strong>Ce que Mélanie retient, ses mots à la fin de la rencontre.</strong> « Le 1<sup>er</sup> mars, je veux qu'on puisse réserver et payer en ligne, en français et en anglais, sans doubles réservations avec Viator. La décharge doit être prête avant le 1<sup>er</sup> juin. Et je veux savoir combien ça me coûte par année, en un chiffre. »<br>
+<strong>Ce que Mélanie retient, ses mots à la fin de la rencontre.</strong> « Le 1<sup>er</sup> mars, faut que le monde puisse réserver pis payer en ligne, en français pis en anglais, sans doubles réservations avec Viator. La décharge, elle, faut qu'elle soit prête avant le 1<sup>er</sup> juin. Pis je veux savoir combien ça va me coûter par année. Un chiffre. »<br>
 Le coût par année, c'est le devis du Lab 08 : on le reprend juste après, ligne par ligne. La réservation en ligne et la décharge, ce sont les récits qu'on écrit ce soir.
 </div>
 
@@ -80,7 +81,7 @@ Une combinaison prise **pour montrer les calculs**, pas une recommandation : Bó
 | Courriel : Google Workspace | déjà payé, ne change pas | (350 $) | (350 $) | (350 $) |
 | **Total** | Google Workspace entre parenthèses : nommé, pas compté | **17 274 $** | **5 266 $** | **5 266 $** |
 
-Le total de l'année 2 répond à la question de Mélanie, « combien ça me coûte par année » : **environ 5 300 $** dans la démonstration, dont 3 240 $ de commission qui suivent les ventes.
+Le total de l'année 2 répond à la question de Mélanie, « combien ça va me coûter par année » : **environ 5 300 $** dans la démonstration, dont 3 240 $ de commission qui suivent les ventes.
 
 **Dans le chat :** votre total de l'année 2 ?
 
@@ -95,6 +96,16 @@ Le total de l'année 2 répond à la question de Mélanie, « combien ça me co�
 ## Vos questions sur l'évaluation 2
 
 Dans le chat, maintenant, pour tout le groupe. C'est la dernière période de questions en classe avant la remise du 13 janvier.
+
+---
+
+## Rappel — Qu'est-ce qu'un récit utilisateur ? {#rappel-recit}
+
+Vu à la séance 9 : un **récit utilisateur** dit ce que le site doit faire, du point de vue de la personne qui s'en sert. C'est une phrase en trois morceaux : qui, quoi, pourquoi.
+
+<FigureRecit legende="La forme d'un récit utilisateur, vue à la séance 9." />
+
+Ce soir, on passe de reconnaître à écrire, pour Aventure Saint-Maurice, en trois étapes : **pour qui** (étape 1), **à partir de quoi** (étape 2), et **comment savoir s'il est bon** (étape 3).
 
 ---
 
@@ -117,15 +128,15 @@ Dans le chat, maintenant, pour tout le groupe. C'est la dernière période de qu
 
 **La question.** Vous avez une pleine page de réponses de Mélanie. Comment en faire des récits ?
 
-**La méthode, en trois gestes.**
+**La méthode.**
 1. **Partir du compte rendu** (Lab 09, liste D). Seules les réponses « ce que le site doit faire » deviennent des récits. Une qualité, comme la vitesse ou l'accessibilité, vaut pour tous les récits.
 2. **Se demander qui en profite.** Une même réponse peut donner un récit pour le client et un autre pour Karine.
-3. **Ajouter une phrase « Vérifiable si… »** : ce qu'on verra quand ce sera fait. Un chiffre ou un oui/non, comme les « Réussi si » de vos plans d'essai.
+3. **Ajouter les critères d'acceptation** : ce qu'on vérifiera pour dire « c'est fait ». Un chiffre ou un oui/non, comme les « Réussi si » de vos plans d'essai.
 
 <FigureDeLaReponseAuRecit />
 
 <div class="bg-slate-50 border border-slate-200 text-slate-900 rounded-lg p-4 mb-5">
-<strong>À retenir.</strong> Une réponse peut donner plusieurs récits. Une décision de la cliente ne disparaît pas : elle se vérifie.<br>
+<strong>À retenir.</strong> Une réponse peut donner plusieurs récits. Une décision de la cliente ne disparaît pas : elle devient un critère d'acceptation.<br>
 <strong>Où ça va.</strong> Lab 10, parties 1 et 2. Votre liste servira à la séance 11, pour suivre le parcours complet d'un client.
 </div>
 

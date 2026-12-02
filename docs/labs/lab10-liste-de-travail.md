@@ -9,7 +9,7 @@ aside: false
 <strong>Objectifs du laboratoire</strong><br>
 <ul class="list-disc pl-5">
   <li>Écrire chacun cinq récits utilisateurs à partir des réponses de Mélanie.</li>
-  <li>Bâtir la liste de travail de l'équipe : de 8 à 12 récits, sans doublons, chacun vérifiable.</li>
+  <li>Bâtir la liste de travail de l'équipe : de 8 à 12 récits, sans doublons, chacun avec ses critères d'acceptation.</li>
   <li>Réécrire les récits mal écrits de Mélanie.</li>
 </ul>
 </div>
@@ -31,7 +31,7 @@ aside: false
 | Partie | Durée | Ce que vous faites |
 |:--|:-:|:--|
 | 1 — Chacun ses cinq récits | 15 min, seul | Cinq récits, avec au moins trois profils différents |
-| 2 — La liste de travail de l'équipe | 30 min, en équipe | Retirer les doublons, couper les récits trop gros, ajouter la source et « Vérifiable si… » |
+| 2 — La liste de travail de l'équipe | 30 min, en équipe | Retirer les doublons, couper les récits trop gros, ajouter la source et les critères d'acceptation |
 | 3 — Réécrire les récits de Mélanie | 20 min, en équipe | Le défaut de chacun des huit récits, et quatre réécritures |
 | 4 — Préparer le retour | 5 min, en équipe | Le récit le plus difficile à écrire |
 

@@ -5,7 +5,7 @@ numero: 10
 fichier: lab10-fiche-recits.docx
 titre: "La liste de travail de l'équipe"
 contexte: "Mandat Aventure Saint-Maurice · Prépare les séances 11 et 12 · Travail formatif en équipe"
-objectif: "écrire chacun cinq récits utilisateurs, puis bâtir ensemble la liste de travail de l'équipe : tous les récits du projet, sans doublons, chacun vérifiable."
+objectif: "écrire chacun cinq récits utilisateurs, puis bâtir ensemble la liste de travail de l'équipe : tous les récits du projet, sans doublons, chacun avec ses critères d'acceptation."
 regle: "un récit, c'est une personne précise, une seule action, sans outil nommé, et une raison qui n'est pas l'action répétée."
 
 parties:
@@ -33,7 +33,7 @@ parties:
 
   - titre: "La liste de travail de l'équipe"
     duree: "30 min, en équipe"
-    a_faire: "mettez vos récits en commun : retirez les doublons, coupez ceux qui sont trop gros, et gardez de 8 à 12 récits, chacun avec sa source et sa phrase « Vérifiable si… »."
+    a_faire: "mettez vos récits en commun : retirez les doublons, coupez ceux qui sont trop gros, et gardez de 8 à 12 récits, chacun avec sa source et ses critères d'acceptation."
     besoin: "la partie 1 de cette fiche et votre compte rendu du Lab 09 (les numéros D1, D2…)."
     blocs:
       - type: liste
@@ -45,7 +45,7 @@ parties:
           - { titre: "je veux…", largeur: 2.5 }
           - { titre: "afin de…", largeur: 2.1 }
           - { titre: "D'où vient-il ?", aide: "D3 du Lab 09, ou document du mandat", largeur: 1.3 }
-          - { titre: "Vérifiable si…", aide: "un chiffre ou un oui/non", largeur: 1.6 }
+          - { titre: "Critères d'acceptation", aide: "ce qu'on vérifie : un chiffre ou un oui/non", largeur: 1.6 }
         exemple:
           - "préposée à l'accueil"
           - "prévenir d'un seul coup tous les clients d'un départ annulé"
@@ -59,7 +59,7 @@ parties:
       - "Au moins 4 profils différents, dont au moins un de l'équipe (gérante, préposée à l'accueil ou guide)"
       - "Les deux priorités du 1er mars ont leurs récits : réserver et payer en ligne, et les places à jour avec Viator"
       - "Chaque récit passe les cinq questions de la séance 10 (trop gros, utilité, vérifiable, flou, solution)"
-      - "Chaque récit a sa source et sa phrase « Vérifiable si… »"
+      - "Chaque récit a sa source et ses critères d'acceptation"
 
   - titre: "Réécrire les récits de Mélanie"
     duree: "20 min, en équipe"
@@ -107,7 +107,7 @@ aide:
     texte: "Même profil et même « afin de » : c'est un doublon. Gardez le mieux écrit, ou fusionnez-les. Même action, mais pour deux profils différents (le parent et Karine annulent tous les deux) : ce sont deux récits, gardez les deux."
   - titre: "D'où viennent les récits ?"
     points:
-      - "Les réponses de Mélanie notées D dans votre compte rendu du Lab 09. Une réponse notée A (à éclaircir) peut donner un récit, mais sa phrase « Vérifiable si… » attendra la réponse."
+      - "Les réponses de Mélanie notées D dans votre compte rendu du Lab 09. Une réponse notée A (à éclaircir) peut donner un récit, mais ses critères d'acceptation attendront la réponse."
       - "Les trois documents du mandat, surtout les notes de la première rencontre (document 2)."
       - "Une qualité (la vitesse, l'accessibilité, le téléphone) n'est pas un récit à elle seule : elle se vérifie sur tous les récits. Le kayak adapté, lui, peut avoir son récit : « En tant que personne qui utilise un lecteur d'écran, je veux… »."
   - titre: "Où va cette liste ?"

@@ -192,7 +192,7 @@ function etat(r: Recit, d: Defaut) {
       <li v-for="(r, i) in RECITS" :key="r.cle" class="rm-carte" :class="verifie ? (choix[r.cle] === r.defaut ? 'is-reussi' : 'is-rate') : ''">
         <p class="rm-phrase">
           <span class="rm-num">{{ i + 1 }}</span>
-          <span>
+          <span class="rm-morceaux">
             <span class="is-qui"><b>En tant que</b> {{ r.qui }},</span>
             <span class="is-quoi"><b>je veux</b> {{ r.quoi }},</span>
             <span class="is-pourquoi"><b>afin de</b> {{ r.pourquoi }}.</span>
@@ -272,7 +272,8 @@ function etat(r: Recit, d: Defaut) {
 .rm-carte.is-reussi { border-color: var(--vp-c-green-2); }
 .rm-carte.is-rate { border-color: var(--vp-c-red-2); }
 .rm-phrase { display: flex; gap: 0.5rem; margin: 0 0 0.55rem !important; line-height: 1.85; }
-.rm-phrase > span:last-child > span {
+.rm-morceaux { display: flex; flex-direction: column; align-items: flex-start; gap: 0.25rem; line-height: 1.5; }
+.rm-morceaux > span {
   padding: 0.1rem 0.3rem;
   border-radius: 0.3rem;
   background: var(--s);
