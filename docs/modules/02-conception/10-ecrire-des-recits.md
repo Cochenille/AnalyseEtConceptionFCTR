@@ -51,7 +51,7 @@ Sa dernière phrase, c'est le retour suivant. Les deux premières, ce sont les r
 
 ## Retour sur le Lab 08 — Le devis, ligne par ligne {#retour-lab-08}
 
-Toutes les équipes ont trouvé la partie 3 difficile, et c'est normal : chaque ligne du devis vient d'un endroit différent. On la reprend ensemble, ligne par ligne. **Ouvrez votre fiche du Lab 08 et les [tableaux de comparaison communs](./../../fiches/eval2-tableaux-communs.docx).** Après chaque ligne montrée, vous remplissez la vôtre.
+Toutes les équipes ont trouvé la partie 3 difficile, et c'est normal : chaque ligne du devis vient d'un endroit différent. On la reprend ensemble, ligne par ligne. **Ouvrez votre fiche du Lab 08 et les <a href="./../../fiches/eval2-tableaux-communs.docx" download>tableaux de comparaison communs</a>.** Après chaque ligne montrée, vous remplissez la vôtre.
 
 <div class="bg-yellow-50 border border-yellow-200 text-yellow-900 rounded-lg p-4 mb-5">
 <strong>La ligne grisée de la fiche était un exemple inventé.</strong> « 2 600 réservations × 80 $ × 2 % » montrait la forme du calcul, pas les chiffres d'Aventure Saint-Maurice. Pour la commission, partez de <strong>216 000 $ par année</strong> : 1 800 réservations payées en ligne (7 sur 10) × 120 $ en moyenne, le montant confirmé par Mélanie le 25 novembre.
