@@ -1,0 +1,121 @@
+# Lab 11 — Le parcours d'un client (séance 11, 9 décembre 2026)
+# python outils/fiches/generer_fiche.py outils/fiches/labs/lab11.yaml
+
+numero: 11
+fichier: lab11-fiche-parcours.docx
+titre: "Le parcours d'un client"
+contexte: "Mandat Aventure Saint-Maurice · Prépare la séance 12 · Travail formatif en équipe"
+objectif: "suivre un client d'Aventure Saint-Maurice geste par geste, du premier clic jusqu'au quai, trouver où il risque de bloquer, et écrire les récits de ce que personne n'avait prévu."
+regle: "on suit une personne, pas le site. Chaque geste compte, même ceux qui se passent hors du site."
+identification:
+  - "Le client suivi (A, B ou C)"
+
+parties:
+  - titre: "Dessiner le parcours"
+    duree: "25 min, en équipe"
+    a_faire: "choisissez un des trois clients ci-dessous, puis écrivez son parcours en 8 à 12 étapes, du premier clic jusqu'au quai. Pour chaque étape, notez le récit de votre liste qui la couvre, ou « aucun »."
+    besoin: "votre liste de travail (Lab 10, partie 2) et vos réponses de l'activité 1 de la séance 11 (le parcours d'Isabelle)."
+    blocs:
+      - type: liste
+        rangees:
+          - "A — Isabelle, le parent : réserve la location de 2 kayaks doubles pour la famille, un dimanche d'août. Elle n'a jamais signé de décharge chez vous."
+          - "B — Sarah et Mike, touristes d'Ottawa : réservent la via ferrata La Falaise en anglais, pour le surlendemain, depuis leur hôtel."
+          - "C — Marc, enseignant de 6e année : inscrit ses 28 élèves pour une demi-journée en juin, du formulaire de demande jusqu'aux décharges des parents."
+        hauteur: 0.4
+        colonnes:
+          - { titre: "Les trois clients possibles", aide: "surlignez celui que vous suivez", largeur: 9.5 }
+      - type: liste
+        prefixe: P
+        rangees: 12
+        hauteur: 0.45
+        colonnes:
+          - { titre: "Que fait la personne ?", aide: "un geste, avec un verbe", largeur: 3.6 }
+          - { titre: "Où ?", aide: "site, courriel, texto, téléphone, comptoir, quai", largeur: 1.6 }
+          - { titre: "Quel récit la couvre ?", aide: "un numéro U du Lab 10, ou « aucun »", largeur: 1.8 }
+          - { titre: "Qui d'autre agit ?", aide: "Karine, Mélanie, le guide… ou personne", largeur: 1.9 }
+        exemple:
+          - "Signe une seule fois la décharge pour ses deux enfants"
+          - "Téléphone, lien du courriel"
+          - "U4"
+          - "Personne"
+      - type: texte
+        consigne: "Les récits de votre liste qui ne sont sur aucune étape de ce parcours : leurs numéros U. Ils ne sont pas inutiles : on les classera à la séance 12."
+        lignes: 2
+    cochez:
+      - "Le parcours commence avant le site (Google, Facebook, Viator…) et finit au quai, pas au paiement"
+      - "Chaque étape a un récit, ou « aucun »"
+      - "Au moins une étape où quelqu'un de l'équipe d'Aventure Saint-Maurice agit (Karine, Mélanie, le guide)"
+
+  - titre: "Où ça accroche"
+    duree: "20 min, en équipe"
+    a_faire: "choisissez les 4 étapes où votre client risque le plus de bloquer. Pour chacune, comptez, puis dites ce qu'on change : un récit nouveau ou modifié, ou un critère d'acceptation ajouté."
+    besoin: "votre parcours (partie 1) et les trois questions de l'étape 2 de la séance 11 : combien de gestes, combien de cases, et si ça ne marche pas ?"
+    blocs:
+      - type: liste
+        rangees: 4
+        hauteur: 0.65
+        colonnes:
+          - { titre: "Quelle étape ?", aide: "P1, P2…", largeur: 1.0 }
+          - { titre: "Combien ?", aide: "écrans, clics ou cases, estimés", largeur: 1.6 }
+          - { titre: "Qu'est-ce qui peut bloquer la personne ?", aide: "ce qu'elle voit, ce qu'elle ne sait pas", largeur: 3.3 }
+          - { titre: "Ce qu'on change", aide: "le récit (U…) et le critère d'acceptation ajouté", largeur: 3.1 }
+        exemple:
+          - "P6"
+          - "14 cases"
+          - "Elle doit inventer un mot de passe et donner son adresse postale, sur son téléphone, le soir"
+          - "U2 : nouveau critère « au plus 6 cases, sans créer de compte »"
+    cochez:
+      - "Chaque accroche a un chiffre (écrans, clics ou cases)"
+      - "Au moins une accroche porte sur « et si ça ne marche pas ? » : ce que la personne voit quand ça bloque"
+
+  - titre: "Et si… ?"
+    duree: "25 min, en équipe"
+    a_faire: "trouvez 5 situations que personne n'a prévues dans votre parcours, et écrivez pour chacune un nouveau récit, avec la décision de Mélanie qui le règle."
+    besoin: "votre compte rendu de la rencontre (Lab 09, listes D et A) et la réponse écrite de Mélanie du 27 novembre."
+    blocs:
+      - type: liste
+        rangees: 5
+        hauteur: 0.75
+        colonnes:
+          - { titre: "Où ?", aide: "P1, P2…", largeur: 0.8 }
+          - { titre: "Et si… ?", aide: "la situation", largeur: 2.2 }
+          - { titre: "Ce que Mélanie a décidé", aide: "le n° D du Lab 09, ou « à éclaircir »", largeur: 2.3 }
+          - { titre: "Le nouveau récit", aide: "numéroté à la suite de votre liste (U13…)", largeur: 2.9 }
+          - { titre: "Critères d'acceptation", aide: "un chiffre ou un oui/non", largeur: 1.6 }
+        exemple:
+          - "P4"
+          - "Et si le départ de 9 h est complet ?"
+          - "À éclaircir : propose-t-on le départ de 13 h ?"
+          - "U13 — En tant que parent, je veux voir les autres départs de la journée, afin de ne pas recommencer ma recherche"
+          - "Les départs du jour qui ont de la place s'affichent"
+    cochez:
+      - "Une situation où le client change d'idée, une où l'entreprise change le plan, une où quelque chose bloque"
+      - "Aucune règle n'est inventée : chaque décision vient de Mélanie, sinon elle est « à éclaircir »"
+      - "Chaque nouveau récit passe les cinq questions de la séance 10"
+
+  - titre: "Préparer le retour"
+    duree: "5 min, à la fin de la soirée"
+    a_faire: "choisissez l'accroche la plus grave de votre parcours. Vous la lirez au début de la séance 12."
+    blocs:
+      - type: texte
+        consigne: "L'étape (P…), ce qui bloque, et ce que ça coûterait à Aventure Saint-Maurice si on ne changeait rien, en deux phrases."
+        lignes: 2
+    cochez:
+      - "La fiche est déposée dans l'équipe Teams du cours, ce soir"
+      - "Vos nouveaux récits sont ajoutés à votre liste de travail"
+
+aide:
+  - titre: "Les trois questions à poser à chaque étape"
+    points:
+      - "Combien de gestes ? Comptez les écrans et les clics, du début jusqu'au paiement. Chaque écran doit faire avancer la personne."
+      - "Combien de cases ? Pour chaque case : qui s'en sert, après ? Une case dont personne ne se sert part; une case utile ailleurs y déménage."
+      - "Et si ça ne marche pas ? Qu'est-ce que la personne voit ? Un bon message dit ce qui s'est passé et quoi faire maintenant."
+  - titre: "Où chercher les « Et si… ? »"
+    points:
+      - "La personne change d'idée : elle annule, elle arrive en retard, elle veut changer de date, il manque un enfant."
+      - "L'entreprise change le plan : l'orage, le vent, pas assez de monde pour partir, un guide malade."
+      - "Quelque chose bloque : le départ est complet, la carte est refusée, l'enfant est trop jeune, Internet coupe au chalet."
+  - titre: "Mélanie a déjà tranché plusieurs de ces situations"
+    texte: "Relisez votre compte rendu : l'annulation par le client, l'annulation par l'entreprise, le retard, la liste d'attente, l'âge minimum, la réservation de dernière minute, le nombre minimum de participants. Une situation qu'elle n'a pas réglée va dans « à éclaircir » : ne choisissez pas la règle à sa place."
+  - titre: "Le parcours ne s'arrête pas au paiement"
+    texte: "Ce qui se passe après compte autant : le courriel de confirmation, la décharge, le rappel la veille, l'arrivée au comptoir, la liste du guide au quai. Pour Marc (client C), le parcours passe aussi par les parents de ses élèves."

@@ -53,6 +53,11 @@ import FigureProfils from "./components/FigureProfils.vue"
 import FigureDeLaReponseAuRecit from "./components/FigureDeLaReponseAuRecit.vue"
 import FigureCinqDefauts from "./components/FigureCinqDefauts.vue"
 import RecitsDeMelanie from "./components/RecitsDeMelanie.vue"
+import FigureParcours from "./components/FigureParcours.vue"
+import ParcoursEnDesordre from "./components/ParcoursEnDesordre.vue"
+import FigureAccroches from "./components/FigureAccroches.vue"
+import FormulaireTropLong from "./components/FormulaireTropLong.vue"
+import FigureEtSi from "./components/FigureEtSi.vue"
 
 
 export default {
@@ -114,6 +119,11 @@ export default {
     app.component("FigureDeLaReponseAuRecit", FigureDeLaReponseAuRecit);
     app.component("FigureCinqDefauts", FigureCinqDefauts);
     app.component("RecitsDeMelanie", RecitsDeMelanie);
+    app.component("FigureParcours", FigureParcours);
+    app.component("ParcoursEnDesordre", ParcoursEnDesordre);
+    app.component("FigureAccroches", FigureAccroches);
+    app.component("FormulaireTropLong", FormulaireTropLong);
+    app.component("FigureEtSi", FigureEtSi);
   }
 }
 

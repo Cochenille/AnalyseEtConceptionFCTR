@@ -11,8 +11,8 @@ Compétence **HK33** — séances 9 à 19. La partie 1 demandait : **peut-on le 
 
 <ol class="frise">
   <li><span class="frise-date">25 nov.</span><strong>Séance 9</strong><span class="frise-sous">La rencontre avec la cliente · Lab 09</span></li>
-  <li class="is-actuelle"><span class="frise-date">2 déc.</span><strong>Séance 10</strong><span class="frise-sous">Écrire des récits utilisateurs · Lab 10</span></li>
-  <li><span class="frise-date">9 déc.</span><strong>Séance 11</strong><span class="frise-sous">Le parcours de l'utilisateur</span></li>
+  <li><span class="frise-date">2 déc.</span><strong>Séance 10</strong><span class="frise-sous">Écrire des récits utilisateurs · Lab 10</span></li>
+  <li class="is-actuelle"><span class="frise-date">9 déc.</span><strong>Séance 11</strong><span class="frise-sous">Le parcours de l'utilisateur · Lab 11</span></li>
   <li><span class="frise-date">16 déc.</span><strong>Séance 12</strong><span class="frise-sous">Les priorités et la grille des maquettes</span></li>
   <li class="is-pause"><span class="frise-date">21 déc. au 10 janv.</span><strong>—</strong><span class="frise-sous">Vacances des fêtes</span></li>
   <li><span class="frise-date">13 janv.</span><strong>Séance 13</strong><span class="frise-sous">Examiner des maquettes</span><span class="frise-badge">Remise éval. 2 · 20&nbsp;% · Énoncé éval. 3</span></li>
@@ -35,3 +35,5 @@ Compétence **HK33** — séances 9 à 19. La partie 1 demandait : **peut-on le 
   - [Lab 09 — La rencontre avec Mélanie et son compte rendu](./../../labs/lab09-rencontre-avec-melanie)
 - [Séance 10 — Écrire des récits utilisateurs](./10-ecrire-des-recits)
   - [Lab 10 — La liste de travail de l'équipe](./../../labs/lab10-liste-de-travail)
+- [Séance 11 — Le parcours de l'utilisateur](./11-parcours-utilisateur)
+  - [Lab 11 — Le parcours d'un client](./../../labs/lab11-parcours-client)
