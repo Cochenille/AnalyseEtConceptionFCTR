@@ -97,7 +97,7 @@ watch([choix, verifie], () => {
       <div class="ft-telephone" aria-hidden="true">
         <div class="ft-ecran">
           <p class="ft-entete">Aventure Saint-Maurice</p>
-          <p class="ft-etape">Excursion guidée en kayak · sam. 10 juillet, 9 h<br /><strong>Étape 4 sur 6 : vos informations</strong></p>
+          <p class="ft-etape">Excursion guidée en kayak · sam. 10 juillet, 9 h<br /><strong>Vos informations</strong></p>
           <div
             v-for="c in CASES"
             :key="c.cle"

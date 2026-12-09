@@ -10,6 +10,17 @@ aside: false
 - **Repérer** les endroits où il risque de bloquer : trop de gestes, trop de cases, rien de prévu quand ça ne marche pas.
 - **Transformer** les situations que personne n'a prévues (annulation, orage, départ complet) en nouveaux récits.
 
+<div class="bg-slate-50 border border-slate-200 text-slate-900 rounded-lg p-4 mb-5">
+<strong>Où on en est.</strong> Rencontre (séance 9) → récits (séance 10) → <strong>parcours (ce soir)</strong> → priorités (séance 12) → maquettes (séance 13).<br>
+À la séance 10, on a écrit les récits un par un. Ce soir, on les met bout à bout pour vérifier trois choses, avant de dessiner le moindre écran :
+<ol class="list-decimal pl-5">
+  <li><strong>Est-ce complet ?</strong> Le client arrive-t-il au bout ? (étape 1)</li>
+  <li><strong>Est-ce que ça se fait bien ?</strong> On prend une étape à la loupe. (étape 2)</li>
+  <li><strong>Est-ce que ça tient quand ça va mal ?</strong> (étape 3)</li>
+</ol>
+Changer un récit ce soir ne coûte presque rien. Changer un écran une fois programmé coûte beaucoup plus cher.
+</div>
+
 ## Déroulement de la séance
 
 Un retour d'abord, puis la matière en grand groupe, puis le **Lab 11** en équipe jusqu'à la fin de la soirée.
@@ -80,6 +91,8 @@ Isabelle, le parent de la séance 10, réserve l'excursion guidée en kayak pour
 
 **La question.** Le chemin est complet. Mais est-ce qu'Isabelle va le faire jusqu'au bout, un soir, sur son téléphone ?
 
+**Le changement d'échelle.** À l'étape 1, on a regardé le chemin de loin : une ligne par étape. Maintenant, on prend **une étape à la loupe** et on regarde ce qu'elle demande vraiment à la personne.
+
 **La méthode.** À chaque étape, on pose trois questions. On reprend la boulangerie.
 
 <FigureAccroches />
@@ -93,7 +106,7 @@ Isabelle, le parent de la séance 10, réserve l'excursion guidée en kayak pour
 
 <div class="bg-blue-50 border border-blue-200 text-blue-900 rounded-lg p-4 mb-5">
 <strong>Consigne (8 min en équipe, puis 10 min de retour en grand groupe)</strong><br>
-Un stagiaire a monté l'écran « Vos informations » de la réservation. Isabelle doit remplir 14 cases avant de payer.
+On prend à la loupe l'<strong>étape 5 du parcours d'Isabelle</strong> (activité 1) : « Entre son nom, son courriel et son cellulaire ». Sur le parcours, ça tient en une ligne. Mais un stagiaire a monté l'écran, et Isabelle doit maintenant remplir 14 cases avant de payer.
 <ol class="list-decimal pl-5">
   <li><strong>Pour chaque case</strong>, décidez : la garder, l'enlever, ou la mettre ailleurs. Regardez le compteur descendre.</li>
   <li><strong>Cliquez sur « Vérifier »</strong> : chaque réponse vient d'une décision de Mélanie.</li>
