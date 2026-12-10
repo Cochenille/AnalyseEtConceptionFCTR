@@ -85,7 +85,7 @@ const title = props.title ?? "À faire cette semaine";
                   border: 1px solid var(--vp-c-divider);
                 "
               >
-                ⏱ {{ s.time }}
+                {{ s.time }}
               </span>
             </div>
 

@@ -30,7 +30,7 @@ const ETAPES: Etape[] = [
       <p class="fp-note is-hors"><strong>Hors du chemin :</strong> U7 · lire l'histoire de la boulangerie. Utile, mais la cliente arrive au bout sans lui : il peut attendre.</p>
     </div>
     <figcaption>
-      <strong>Un parcours, c'est une personne, un but, et chaque geste jusqu'au but.</strong> À chaque étape, on note le
+      <strong>Un parcours, c'est une personne, un but, et chaque action jusqu'au but.</strong> À chaque étape, on note le
       récit qui la couvre. Une étape sans récit est un trou. Les récits qui sont sur le chemin sont les plus importants.
     </figcaption>
   </figure>

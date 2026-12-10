@@ -8,7 +8,7 @@ aside: false
 <div class="bg-blue-50 border border-blue-200 text-blue-900 rounded-lg p-4 mb-5">
 <strong>Objectifs du laboratoire</strong><br>
 <ul class="list-disc pl-5">
-  <li>Suivre un client geste par geste, du premier clic jusqu'au quai.</li>
+  <li>Suivre un client étape par étape, du premier clic jusqu'au quai.</li>
   <li>Trouver les quatre endroits où il risque le plus de bloquer, chiffres à l'appui.</li>
   <li>Écrire cinq nouveaux récits pour les situations que personne n'avait prévues.</li>
 </ul>
@@ -31,9 +31,9 @@ aside: false
 | Partie | Durée | Ce que vous faites |
 |:--|:-:|:--|
 | 1 — Dessiner le parcours | 25 min | De 8 à 12 étapes, chacune avec son récit, ou « aucun » |
-| 2 — Où ça accroche | 20 min | Les 4 étapes les plus risquées, comptées, et ce qu'on change |
+| 2 — Où ça bloque | 20 min | Les 4 étapes les plus risquées, comptées, et ce qu'on change |
 | 3 — Et si… ? | 25 min | 5 situations imprévues, 5 nouveaux récits |
-| 4 — Préparer le retour | 5 min | L'accroche la plus grave |
+| 4 — Préparer le retour | 5 min | Le blocage le plus grave |
 
 Toutes les consignes sont dans la fiche. La matière est dans la [séance 11](./../modules/02-conception/11-parcours-utilisateur).
 

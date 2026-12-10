@@ -1,9 +1,8 @@
 <script setup lang="ts">
 // Séance 11, étape 2 : les trois questions à poser à chaque étape d'un parcours
-// (plan de cours, semaine 11 : nombre de clics, nombre de cases, ce qui arrive quand ça ne marche pas).
+// (plan de cours, semaine 11 : nombre de clics, nombre de champs, ce qui arrive quand ça ne marche pas).
 // Exemples de la boulangerie, pour ne pas donner les réponses de l'activité sur le formulaire.
 type Question = {
-  symbole: string;
   titre: string;
   test: string;
   avant: string;
@@ -13,23 +12,20 @@ type Question = {
 
 const QUESTIONS: Question[] = [
   {
-    symbole: "👆",
-    titre: "Combien de gestes ?",
+    titre: "Combien de clics ?",
     test: "Comptez les écrans et les clics, du début jusqu'au paiement.",
     avant: "Menu → Produit → Panier → « Créez votre compte » → Confirmez votre courriel → Paiement : 6 écrans",
     apres: "Menu → Produit → Coordonnées → Paiement : 4 écrans",
-    regle: "Chaque écran doit faire avancer la personne. Sinon, il part.",
+    regle: "Chaque écran doit faire avancer la personne. Sinon, elle abandonne.",
   },
   {
-    symbole: "▭",
-    titre: "Combien de cases ?",
-    test: "Pour chaque case : qu'est-ce qu'on en fait, après ?",
+    titre: "Combien de champs ?",
+    test: "Pour chaque champ : qui s'en sert, et quand ?",
     avant: "L'adresse postale, pour du pain qu'on vient chercher au comptoir",
-    apres: "Nom, courriel, cellulaire : 3 cases",
-    regle: "Une case dont personne ne se sert part. Une case utile ailleurs y déménage.",
+    apres: "Nom, courriel, cellulaire : 3 champs",
+    regle: "Un champ qui ne sert à personne, on l'enlève. Un champ utile à une autre étape, on le déplace là.",
   },
   {
-    symbole: "⚠",
     titre: "Et si ça ne marche pas ?",
     test: "Qu'est-ce que la personne voit quand ça bloque ?",
     avant: "« Erreur 402. »",
@@ -42,9 +38,9 @@ const QUESTIONS: Question[] = [
 <template>
   <figure class="fig7 fa">
     <div class="fa-grille">
-      <article v-for="q in QUESTIONS" :key="q.titre" class="fa-carte">
+      <article v-for="(q, i) in QUESTIONS" :key="q.titre" class="fa-carte">
         <header class="fa-tete">
-          <span class="fa-symbole" aria-hidden="true">{{ q.symbole }}</span>
+          <span class="fa-symbole" aria-hidden="true">{{ i + 1 }}</span>
           <strong>{{ q.titre }}</strong>
         </header>
         <p class="fa-test">{{ q.test }}</p>
@@ -55,7 +51,7 @@ const QUESTIONS: Question[] = [
     </div>
     <figcaption>
       <strong>Trois questions, à chaque étape du parcours.</strong> Là où la réponse est « trop », la personne risque
-      d'abandonner, ou d'appeler Karine. C'est une <em>accroche</em> : on change le récit, ou on lui ajoute un critère
+      d'abandonner, ou d'appeler Karine. C'est un <em>point de blocage</em> : on change le récit, ou on lui ajoute un critère
       d'acceptation.
     </figcaption>
   </figure>

@@ -1,7 +1,7 @@
 <script setup lang="ts">
 // Séance 11, activité 2 : le formulaire de réservation trop long.
-// Un stagiaire a monté l'écran « Vos informations » de l'excursion guidée en kayak : 14 cases.
-// Pour chaque case : la garder, l'enlever, ou la mettre ailleurs (la décharge, le formulaire des groupes).
+// Un stagiaire a monté l'écran « Vos informations » de l'excursion guidée en kayak : 14 champs.
+// Pour chaque champ : le garder, l'enlever ou le déplacer (la décharge, le formulaire des groupes).
 // Les réponses s'appuient sur les décisions de Mélanie (rencontre du 25 novembre).
 import { computed, onMounted, reactive, ref, watch } from "vue";
 import BoutonCopier from "./BoutonCopier.vue";
@@ -11,7 +11,7 @@ type Choix = "garder" | "enlever" | "ailleurs";
 const CHOIX: Record<Choix, { nom: string; symbole: string }> = {
   garder: { nom: "Garder", symbole: "✓" },
   enlever: { nom: "Enlever", symbole: "✕" },
-  ailleurs: { nom: "Mettre ailleurs", symbole: "→" },
+  ailleurs: { nom: "Déplacer", symbole: "→" },
 };
 
 type Case = { cle: string; libelle: string; genre: "texte" | "coche" | "choix"; attendu: Choix; pourquoi: string };
@@ -25,10 +25,10 @@ const CASES: Case[] = [
   { cle: "motdepasse", libelle: "Créez un mot de passe *", genre: "texte", attendu: "enlever", pourquoi: "« Surtout pas! Les gens détestent ça. » On réserve sans créer de compte." },
   { cle: "nombre", libelle: "Nombre d'adultes et d'enfants *", genre: "choix", attendu: "garder", pourquoi: "Le prix change : 65 $ par adulte, 45 $ par enfant. Et les places du départ aussi." },
   { cle: "age", libelle: "Âge de chaque enfant *", genre: "choix", attendu: "garder", pourquoi: "Kayak : dès 6 ans, dans un double avec un adulte. Le site peut refuser un enfant de 4 ans avant le paiement, pas au quai." },
-  { cle: "sante", libelle: "Allergies, épilepsie, problèmes cardiaques, sait nager *", genre: "texte", attendu: "ailleurs", pourquoi: "C'est la décharge : une par personne, par saison. La demander à chaque réservation fait tout remplir de nouveau." },
+  { cle: "sante", libelle: "Allergies, épilepsie, problèmes cardiaques, sait nager *", genre: "texte", attendu: "ailleurs", pourquoi: "C'est la décharge : une par personne, par saison. Si on la demande à chaque réservation, il faut tout remplir de nouveau." },
   { cle: "signature", libelle: "Signez la décharge ici *", genre: "texte", attendu: "ailleurs", pourquoi: "« Le lien de la décharge doit partir avec la confirmation. » On la signe après avoir payé, pas avant." },
   { cle: "ecole", libelle: "Nom de l'entreprise ou de l'école", genre: "texte", attendu: "ailleurs", pourquoi: "Les groupes ne réservent pas ici : ils remplissent le formulaire de demande, et Mélanie fait la soumission." },
-  { cle: "source", libelle: "Comment nous avez-vous connus ? *", genre: "choix", attendu: "enlever", pourquoi: "Une case obligatoire de plus. Les statistiques du site disent d'où viennent les réservations, sans rien demander au client." },
+  { cle: "source", libelle: "Comment nous avez-vous connus ? *", genre: "choix", attendu: "enlever", pourquoi: "Un champ obligatoire de plus. Les statistiques du site disent d'où viennent les réservations, sans rien demander au client." },
   { cle: "infolettre", libelle: "☑ Je veux recevoir l'infolettre (déjà cochée)", genre: "coche", attendu: "enlever", pourquoi: "Il n'y a pas d'infolettre. Et une case déjà cochée ne prouve pas que la personne a donné son accord." },
   { cle: "conditions", libelle: "☐ J'ai lu les conditions : annulation à 48 h, retard de 15 min *", genre: "coche", attendu: "garder", pourquoi: "« Ça doit être écrit avant de payer. » C'est l'étape qui manquait à l'activité 1." },
 ];
@@ -58,7 +58,7 @@ function texteReponses() {
     l.push(`${i + 1}. ${c.libelle.replace(/[☑☐] /, "")} — notre choix : ${ch ? CHOIX[ch].nom : "—"}`);
     if (verifie.value) l.push(`   Correction : ${CHOIX[c.attendu].nom}. ${c.pourquoi}`);
   });
-  l.push("", `Cases à remplir avec nos choix : ${nbCases.value} (au départ : ${CASES.length})`);
+  l.push("", `Champs à remplir avec nos choix : ${nbCases.value} (au départ : ${CASES.length})`);
   return l.join("\n");
 }
 
@@ -114,12 +114,12 @@ watch([choix, verifie], () => {
       <div>
         <div class="ft-compteur" :class="{ 'is-ok': nbCases <= nbAttendu }">
           <span class="ft-chiffre">{{ nbCases }}</span>
-          <span>cases à remplir sur l'écran<br /><small>au départ : {{ CASES.length }}</small></span>
+          <span>champs à remplir sur l'écran<br /><small>au départ : {{ CASES.length }}</small></span>
         </div>
         <ol class="ft-liste">
           <li v-for="(c, i) in CASES" :key="c.cle" class="ft-ligne">
             <span class="ft-libelle"><span class="ft-num">{{ i + 1 }}</span>{{ c.libelle }}</span>
-            <span class="ft-choix" role="radiogroup" :aria-label="'Que faire de la case : ' + c.libelle">
+            <span class="ft-choix" role="radiogroup" :aria-label="'Que faire du champ : ' + c.libelle">
               <label v-for="(d, k) in CHOIX" :key="k" class="ft-pastille" :class="etat(c, k as Choix)">
                 <input v-model="choix[c.cle]" type="radio" :name="'ft-' + c.cle" :value="k" class="ft-radio" />
                 <span aria-hidden="true">{{ d.symbole }}</span>{{ d.nom }}
@@ -132,12 +132,12 @@ watch([choix, verifie], () => {
     </div>
 
     <div class="ft-boutons">
-      <span class="ft-compte">{{ nbRepondues }} sur {{ CASES.length }} cases décidées</span>
+      <span class="ft-compte">{{ nbRepondues }} sur {{ CASES.length }} champs décidés</span>
       <button type="button" class="ft-action is-principal" @click="verifie = true">Vérifier</button>
-      <span v-if="verifie" class="ft-compte">Bonnes réponses : {{ nbBonnes }} sur {{ CASES.length }}. Avec les bons choix, il reste {{ nbAttendu }} cases.</span>
+      <span v-if="verifie" class="ft-compte">Bonnes réponses : {{ nbBonnes }} sur {{ CASES.length }}. Avec les bons choix, il reste {{ nbAttendu }} champs.</span>
     </div>
 
-    <p class="ft-rappel">Vos réponses restent dans ce navigateur, mais elles peuvent disparaître si la cache est vidée. <strong>Copiez-les dans vos notes</strong> : la partie 2 du Lab 11 vous demande de compter les cases de votre propre parcours.</p>
+    <p class="ft-rappel">Vos réponses restent dans ce navigateur, mais elles peuvent disparaître si la cache est vidée. <strong>Copiez-les dans vos notes</strong> : la partie 2 du Lab 11 vous demande de compter les champs de votre propre parcours.</p>
     <div class="ft-pied">
       <BoutonCopier :texte="texteReponses" />
       <button type="button" class="ft-action" @click="reinitialiser">Recommencer</button>

@@ -115,8 +115,8 @@ Copropriétaire — Aventure Saint-Maurice<br>
 ### Le site actuel et les outils
 
 - Site Wix créé en 2017 par le neveu de Patrick. Le **compte Wix est à son nom** et c'est lui qui paie le forfait avec sa carte de crédit; Mélanie le rembourse chaque année.
-- Le nom de domaine `aventure-stmaurice.com` a été acheté par le neveu. Mélanie « pense » qu'il est chez GoDaddy.
-- Les adresses courriel `@aventure-stmaurice.com` passent par **Google Workspace** (3 comptes : Mélanie, Patrick, info@).
+- Le nom de domaine `aventure-stmaurice.com` a été acheté par le neveu. Mélanie « pense » qu'il est chez GoDaddy. Il coûte **environ 25 $ par année**; comme pour Wix, c'est le neveu qui paie et Mélanie le rembourse.
+- Les adresses courriel `@aventure-stmaurice.com` passent par **Google Workspace** (3 comptes : Mélanie, Patrick, info@), environ **350 $ par année**, payés par l'entreprise. Mélanie veut les garder.
 - Réseaux sociaux : une page Facebook (environ 8 000 abonnés), un compte Instagram, une fiche Google avec 1 100 avis (note moyenne de 4,7).
 - Patrick a **environ 60 Go de vidéos** 4K de drone et de caméra GoPro. Il voudrait une vidéo plein écran qui joue dès l'ouverture de la page d'accueil. « Comme les grosses stations de ski. »
 - Aucune statistique de visite. « Je ne sais pas si le site est visité. »

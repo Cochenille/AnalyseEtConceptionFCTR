@@ -5,8 +5,8 @@ numero: 11
 fichier: lab11-fiche-parcours.docx
 titre: "Le parcours d'un client"
 contexte: "Mandat Aventure Saint-Maurice · Prépare la séance 12 · Travail formatif en équipe"
-objectif: "suivre un client d'Aventure Saint-Maurice geste par geste, du premier clic jusqu'au quai, trouver où il risque de bloquer, et écrire les récits de ce que personne n'avait prévu."
-regle: "on suit une personne, pas le site. Chaque geste compte, même ceux qui se passent hors du site."
+objectif: "suivre un client d'Aventure Saint-Maurice étape par étape, du premier clic jusqu'au quai, trouver où il risque de bloquer, et écrire les récits de ce que personne n'avait prévu."
+regle: "on suit une personne, pas le site. Chaque étape compte, même celles qui se passent hors du site."
 identification:
   - "Le client suivi (A, B ou C)"
 
@@ -29,7 +29,7 @@ parties:
         rangees: 12
         hauteur: 0.45
         colonnes:
-          - { titre: "Que fait la personne ?", aide: "un geste, avec un verbe", largeur: 3.6 }
+          - { titre: "Que fait la personne ?", aide: "une action, avec un verbe", largeur: 3.6 }
           - { titre: "Où ?", aide: "site, courriel, texto, téléphone, comptoir, quai", largeur: 1.6 }
           - { titre: "Quel récit la couvre ?", aide: "un numéro U du Lab 10, ou « aucun »", largeur: 1.8 }
           - { titre: "Qui d'autre agit ?", aide: "Karine, Mélanie, le guide… ou personne", largeur: 1.9 }
@@ -46,27 +46,27 @@ parties:
       - "Chaque étape a un récit, ou « aucun »"
       - "Au moins une étape où quelqu'un de l'équipe d'Aventure Saint-Maurice agit (Karine, Mélanie, le guide)"
 
-  - titre: "Où ça accroche"
+  - titre: "Où ça bloque"
     duree: "20 min, en équipe"
     a_faire: "choisissez les 4 étapes où votre client risque le plus de bloquer. Pour chacune, comptez, puis dites ce qu'on change : un récit nouveau ou modifié, ou un critère d'acceptation ajouté."
-    besoin: "votre parcours (partie 1) et les trois questions de l'étape 2 de la séance 11 : combien de gestes, combien de cases, et si ça ne marche pas ?"
+    besoin: "votre parcours (partie 1) et les trois questions de l'étape 2 de la séance 11 : combien de clics, combien de champs, et si ça ne marche pas ?"
     blocs:
       - type: liste
         rangees: 4
         hauteur: 0.65
         colonnes:
           - { titre: "Quelle étape ?", aide: "P1, P2…", largeur: 1.0 }
-          - { titre: "Combien ?", aide: "écrans, clics ou cases, estimés", largeur: 1.6 }
+          - { titre: "Combien ?", aide: "écrans, clics ou champs, estimés", largeur: 1.6 }
           - { titre: "Qu'est-ce qui peut bloquer la personne ?", aide: "ce qu'elle voit, ce qu'elle ne sait pas", largeur: 3.3 }
           - { titre: "Ce qu'on change", aide: "le récit (U…) et le critère d'acceptation ajouté", largeur: 3.1 }
         exemple:
           - "P6"
-          - "14 cases"
+          - "14 champs"
           - "Elle doit inventer un mot de passe et donner son adresse postale, sur son téléphone, le soir"
-          - "U2 : nouveau critère « au plus 6 cases, sans créer de compte »"
+          - "U2 : nouveau critère « au plus 6 champs, sans créer de compte »"
     cochez:
-      - "Chaque accroche a un chiffre (écrans, clics ou cases)"
-      - "Au moins une accroche porte sur « et si ça ne marche pas ? » : ce que la personne voit quand ça bloque"
+      - "Chaque blocage a un chiffre (écrans, clics ou champs)"
+      - "Au moins un blocage porte sur « et si ça ne marche pas ? » : ce que la personne voit quand ça bloque"
 
   - titre: "Et si… ?"
     duree: "25 min, en équipe"
@@ -95,7 +95,7 @@ parties:
 
   - titre: "Préparer le retour"
     duree: "5 min, à la fin de la soirée"
-    a_faire: "choisissez l'accroche la plus grave de votre parcours. Vous la lirez au début de la séance 12."
+    a_faire: "choisissez le blocage le plus grave de votre parcours. Vous le lirez au début de la séance 12."
     blocs:
       - type: texte
         consigne: "L'étape (P…), ce qui bloque, et ce que ça coûterait à Aventure Saint-Maurice si on ne changeait rien, en deux phrases."
@@ -107,8 +107,8 @@ parties:
 aide:
   - titre: "Les trois questions à poser à chaque étape"
     points:
-      - "Combien de gestes ? Comptez les écrans et les clics, du début jusqu'au paiement. Chaque écran doit faire avancer la personne."
-      - "Combien de cases ? Pour chaque case : qui s'en sert, après ? Une case dont personne ne se sert part; une case utile ailleurs y déménage."
+      - "Combien de clics ? Comptez les écrans et les clics, du début jusqu'au paiement. Chaque écran doit faire avancer la personne."
+      - "Combien de champs ? Pour chaque champ : qui s'en sert, et quand ? Un champ qui ne sert à personne, on l'enlève. Un champ utile à une autre étape, on le déplace là."
       - "Et si ça ne marche pas ? Qu'est-ce que la personne voit ? Un bon message dit ce qui s'est passé et quoi faire maintenant."
   - titre: "Où chercher les « Et si… ? »"
     points:

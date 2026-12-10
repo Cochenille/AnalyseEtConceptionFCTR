@@ -49,4 +49,4 @@ Toutes les consignes sont dans la fiche. La matière est dans la [séance 10](./
 
 ## Et ensuite ?
 
-Gardez votre liste de travail. À la **séance 11 (9 décembre)**, on commence par un court retour sur ce lab, puis on suit pas à pas le **parcours d'un client** à partir de vos récits, pour trouver les endroits où il risque de bloquer. À la **séance 12**, on classe les récits par importance pour décider du minimum à livrer le 1<sup>er</sup> mars.
+Gardez votre liste de travail. À la **séance 11 (9 décembre)**, on suit pas à pas le **parcours d'un client** à partir de vos récits, pour trouver les endroits où il risque de bloquer. À la **séance 12**, on classe les récits par importance pour décider du minimum à livrer le 1<sup>er</sup> mars.

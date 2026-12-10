@@ -55,7 +55,7 @@ const DEFAUTS: Defaut[] = [
   },
   {
     cle: "solution",
-    symbole: "⚙",
+    symbole: "→",
     nom: "Impose une solution",
     test: "Nomme-t-il un outil ou une technique ?",
     avant: "En tant que cliente, je veux une application Shopify, afin de commander mon pain.",

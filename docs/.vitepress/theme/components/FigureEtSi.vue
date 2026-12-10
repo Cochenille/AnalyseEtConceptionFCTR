@@ -4,12 +4,11 @@
 // (même parcours qu'à l'étape 1), avec la décision de la propriétaire et le nouveau récit.
 const CHEMIN = ["Voit le menu", "Choisit son pain", "Paie d'avance", "Reçoit la confirmation", "Donne son nom", "Repart avec son sac"];
 
-type Branche = { famille: string; symbole: string; etape: number; etsi: string; decision: string; recit: string };
+type Branche = { famille: string; etape: number; etsi: string; decision: string; recit: string };
 
 const BRANCHES: Branche[] = [
   {
     famille: "La personne change d'idée",
-    symbole: "↩",
     etape: 3,
     etsi: "Et si la cliente veut annuler vendredi soir ?",
     decision: "« Jusqu'à vendredi midi, je rembourse. Après, le pain est cuit. »",
@@ -17,7 +16,6 @@ const BRANCHES: Branche[] = [
   },
   {
     famille: "L'entreprise change le plan",
-    symbole: "⛈",
     etape: 6,
     etsi: "Et si le four brise samedi matin ?",
     decision: "« Je préviens tout le monde avant 7 h et je rembourse. »",
@@ -25,7 +23,6 @@ const BRANCHES: Branche[] = [
   },
   {
     famille: "Quelque chose bloque",
-    symbole: "⛔",
     etape: 2,
     etsi: "Et si le pain aux olives est épuisé ?",
     decision: "« J'en fais 40. Au 41e, on propose un autre pain. »",
@@ -42,10 +39,10 @@ const BRANCHES: Branche[] = [
       </li>
     </ol>
     <div class="es-grille">
-      <article v-for="b in BRANCHES" :key="b.famille" class="es-carte">
+      <article v-for="(b, n) in BRANCHES" :key="b.famille" class="es-carte">
         <header class="es-tete">
-          <span class="es-symbole" aria-hidden="true">{{ b.symbole }}</span>
-          <span><strong>{{ b.famille }}</strong><small>branché sur l'étape {{ b.etape }}</small></span>
+          <span class="es-symbole" aria-hidden="true">{{ n + 1 }}</span>
+          <span><strong>{{ b.famille }}</strong><small>à l'étape {{ b.etape }}</small></span>
         </header>
         <p class="es-etsi">{{ b.etsi }}</p>
         <p class="es-decision"><span class="es-etiq">La propriétaire</span>{{ b.decision }}</p>
@@ -115,6 +112,7 @@ const BRANCHES: Branche[] = [
   border-radius: 0.55rem;
   background: var(--vp-c-yellow-soft);
   font-size: 1.05rem;
+  font-weight: 800;
 }
 .es-etsi { font-weight: 700; font-size: 0.88rem; }
 .es-decision, .es-recit { display: grid; gap: 0.1rem; padding: 0.35rem 0.5rem; border-radius: 0.45rem; }

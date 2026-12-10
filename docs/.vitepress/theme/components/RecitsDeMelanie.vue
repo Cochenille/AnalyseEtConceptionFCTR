@@ -14,7 +14,7 @@ const DEFAUTS: Record<Defaut, { nom: string; symbole: string }> = {
   utilite: { nom: "Sans utilité claire", symbole: "↺" },
   verif: { nom: "Impossible à vérifier", symbole: "?" },
   flou: { nom: "Flou", symbole: "≈" },
-  solution: { nom: "Impose une solution", symbole: "⚙" },
+  solution: { nom: "Impose une solution", symbole: "→" },
 };
 
 type Recit = {

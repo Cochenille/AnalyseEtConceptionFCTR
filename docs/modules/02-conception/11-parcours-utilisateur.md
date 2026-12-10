@@ -7,7 +7,7 @@ aside: false
 
 ## Objectifs
 - **Suivre** le parcours complet d'un client, du premier clic jusqu'au quai, et voir quels récits sont sur son chemin.
-- **Repérer** les endroits où il risque de bloquer : trop de gestes, trop de cases, rien de prévu quand ça ne marche pas.
+- **Repérer** les endroits où il risque de bloquer : trop de clics, trop de champs à remplir, rien de prévu quand ça ne marche pas.
 - **Transformer** les situations que personne n'a prévues (annulation, orage, départ complet) en nouveaux récits.
 
 <div class="bg-slate-50 border border-slate-200 text-slate-900 rounded-lg p-4 mb-5">
@@ -23,36 +23,18 @@ Changer un récit ce soir ne coûte presque rien. Changer un écran une fois pro
 
 ## Déroulement de la séance
 
-Un retour d'abord, puis la matière en grand groupe, puis le **Lab 11** en équipe jusqu'à la fin de la soirée.
+La matière en grand groupe, puis le **Lab 11** en équipe jusqu'à la fin de la soirée. **Gardez votre liste de travail ouverte** (Lab 10, partie 2) : elle sert toute la soirée.
 
-1. Retour sur le Lab 10
-2. Étape 1 — Dessiner le parcours
-3. Activité 1 — Le parcours d'Isabelle
-4. Étape 2 — Où ça accroche ?
-5. Activité 2 — Le formulaire trop long
-6. Étape 3 — Et si… ?
-7. Consignes du Lab 11 et à faire à la maison
-8. Pause
-9. [Lab 11 — Le parcours d'un client](./../../labs/lab11-parcours-client), en équipe, jusqu'à la fin de la soirée
+1. Étape 1 — Dessiner le parcours
+2. Activité 1 — Le parcours d'Isabelle
+3. Étape 2 — Où ça bloque ?
+4. Activité 2 — Le formulaire trop long
+5. Étape 3 — Et si… ?
+6. Consignes du Lab 11 et à faire à la maison
+7. Pause
+8. [Lab 11 — Le parcours d'un client](./../../labs/lab11-parcours-client), en équipe, jusqu'à la fin de la soirée
 
 Le **retour sur le Lab 11** aura lieu au début de la séance 12.
-
----
-
-## Retour sur le Lab 10 {#retour-lab-10}
-
-Dans le chat, une équipe à la fois : **votre récit le plus difficile à écrire** (Lab 10, partie 4). On en prend deux et on les passe ensemble aux cinq questions de la séance 10.
-
-<div class="bg-slate-50 border border-slate-200 text-slate-900 rounded-lg p-4 mb-5">
-<strong>Trois réflexes à garder.</strong>
-<ul class="list-disc pl-5">
-  <li><strong>Un profil précis :</strong> « le parent », « Karine », « le guide ». Jamais « l'utilisateur ».</li>
-  <li><strong>Un critère d'acceptation qui se vérifie :</strong> un chiffre ou un oui/non. « Facile » ne se vérifie pas; « en moins de 3 minutes, sur téléphone » se vérifie.</li>
-  <li><strong>Une décision de Mélanie ne se perd pas :</strong> elle devient un critère d'acceptation (« remboursé si annulé 48 h avant »).</li>
-</ul>
-</div>
-
-**Gardez votre liste de travail ouverte** (Lab 10, partie 2) : elle sert toute la soirée.
 
 ---
 
@@ -60,7 +42,7 @@ Dans le chat, une équipe à la fois : **votre récit le plus difficile à écri
 
 **La question.** Vous avez une douzaine de récits. Chacun est bon. Mais mis bout à bout, est-ce qu'un client arrive vraiment au bout ?
 
-**La méthode.** On suit **une personne** qui a **un but**, geste par geste, du premier clic jusqu'à la fin. On note où se passe chaque geste (le site, un courriel, le comptoir, le quai), puis le récit qui le couvre.
+**La méthode.** On suit **une personne** qui a **un but**, étape par étape, du premier clic jusqu'à la fin. On note où se passe chaque étape (le site, un courriel, le comptoir, le quai), puis le récit qui le couvre.
 
 <FigureParcours />
 
@@ -87,7 +69,7 @@ Isabelle, le parent de la séance 10, réserve l'excursion guidée en kayak pour
 
 ---
 
-## Étape 2 sur 3 — Où ça accroche ? {#ou-ca-accroche}
+## Étape 2 sur 3 — Où ça bloque ? {#ou-ca-bloque}
 
 **La question.** Le chemin est complet. Mais est-ce qu'Isabelle va le faire jusqu'au bout, un soir, sur son téléphone ?
 
@@ -98,7 +80,7 @@ Isabelle, le parent de la séance 10, réserve l'excursion guidée en kayak pour
 <FigureAccroches />
 
 <div class="bg-slate-50 border border-slate-200 text-slate-900 rounded-lg p-4 mb-5">
-<strong>À retenir.</strong> Compter, c'est plus fort qu'avoir une impression : « 6 écrans » convainc, « c'est long » ne convainc personne.<br>
+<strong>À retenir.</strong> Un chiffre vaut mieux qu'une impression. « 6 écrans », ça convainc. « C'est long », ça ne convainc personne.<br>
 <strong>Où ça va.</strong> Dans l'activité qui suit, puis à la partie 2 du Lab 11. Le chiffre devient un critère d'acceptation : « en 4 écrans au plus ».
 </div>
 
@@ -106,14 +88,14 @@ Isabelle, le parent de la séance 10, réserve l'excursion guidée en kayak pour
 
 <div class="bg-blue-50 border border-blue-200 text-blue-900 rounded-lg p-4 mb-5">
 <strong>Consigne (8 min en équipe, puis 10 min de retour en grand groupe)</strong><br>
-On prend à la loupe l'<strong>étape 5 du parcours d'Isabelle</strong> (activité 1) : « Entre son nom, son courriel et son cellulaire ». Sur le parcours, ça tient en une ligne. Mais un stagiaire a monté l'écran, et Isabelle doit maintenant remplir 14 cases avant de payer.
+On prend à la loupe l'<strong>étape 5 du parcours d'Isabelle</strong> (activité 1) : « Entre son nom, son courriel et son cellulaire ». Sur le parcours, ça tient en une ligne. Mais un stagiaire a monté l'écran, et Isabelle doit maintenant remplir 14 champs avant de payer.
 <ol class="list-decimal pl-5">
-  <li><strong>Pour chaque case</strong>, décidez : la garder, l'enlever, ou la mettre ailleurs. Regardez le compteur descendre.</li>
+  <li><strong>Pour chaque champ</strong>, décidez : le garder, l'enlever ou le déplacer. Regardez le compteur descendre.</li>
   <li><strong>Cliquez sur « Vérifier »</strong> : chaque réponse vient d'une décision de Mélanie.</li>
   <li><strong>Copiez vos réponses</strong> avec le bouton.</li>
 </ol>
-<strong>Si vous bloquez :</strong> pour chaque case, demandez-vous qui s'en sert après, et quand.<br>
-<strong>Pour le retour en groupe :</strong> quelle case avez-vous hésité à enlever ?
+<strong>Si vous bloquez :</strong> pour chaque champ, demandez-vous qui s'en sert après, et quand.<br>
+<strong>Pour le retour en groupe :</strong> quel champ avez-vous hésité à enlever ?
 </div>
 
 <FormulaireTropLong />
@@ -129,7 +111,7 @@ On prend à la loupe l'<strong>étape 5 du parcours d'Isabelle</strong> (activit
 <FigureEtSi />
 
 <div class="bg-slate-50 border border-slate-200 text-slate-900 rounded-lg p-4 mb-5">
-<strong>À retenir.</strong> Les imprévus coûtent cher quand personne ne les a prévus : chez Aventure Saint-Maurice, c'est un samedi d'orage avec 60 appels à faire.<br>
+<strong>À retenir.</strong> Un imprévu auquel personne n'a pensé coûte cher : chez Aventure Saint-Maurice, c'est un samedi d'orage avec 60 appels à faire.<br>
 <strong>Où ça va.</strong> À la partie 3 du Lab 11 : cinq « Et si… ? », cinq nouveaux récits, chacun avec la décision de Mélanie qui le règle.
 </div>
 

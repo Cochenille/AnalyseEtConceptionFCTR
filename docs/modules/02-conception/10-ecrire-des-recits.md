@@ -25,9 +25,6 @@ Deux retours d'abord, puis la matière en grand groupe, puis le **Lab 10** en é
 9. Consignes du Lab 10 et à faire à la maison
 10. Pause
 11. [Lab 10 — La liste de travail de l'équipe](./../../labs/lab10-liste-de-travail), en équipe, jusqu'à la fin de la soirée
-
-Le **retour sur le Lab 10** aura lieu au début de la séance 11.
-
 ---
 
 ## Retour sur le Lab 09 {#retour-lab-09}
