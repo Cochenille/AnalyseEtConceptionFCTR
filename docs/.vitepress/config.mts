@@ -108,6 +108,10 @@ export default withMermaid(defineConfig({
 								text: "Séance 11 — Le parcours de l'utilisateur",
 								link: "/modules/02-conception/11-parcours-utilisateur",
 							},
+							{
+								text: "Séance 12 — Les priorités et la grille des maquettes",
+								link: "/modules/02-conception/12-priorites-et-grille",
+							},
 						],
 					},
 				],
@@ -127,6 +131,7 @@ export default withMermaid(defineConfig({
 					{ text: "Lab 09 — La rencontre avec Mélanie", link: "/labs/lab09-rencontre-avec-melanie" },
 					{ text: "Lab 10 — La liste de travail", link: "/labs/lab10-liste-de-travail" },
 					{ text: "Lab 11 — Le parcours d'un client", link: "/labs/lab11-parcours-client" },
+					{ text: "Lab 12 — Le minimum pour le 1er mars", link: "/labs/lab12-minimum-premier-mars" },
 				],
 			},
 			{

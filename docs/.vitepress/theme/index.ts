@@ -58,6 +58,11 @@ import ParcoursEnDesordre from "./components/ParcoursEnDesordre.vue"
 import FigureAccroches from "./components/FigureAccroches.vue"
 import FormulaireTropLong from "./components/FormulaireTropLong.vue"
 import FigureEtSi from "./components/FigureEtSi.vue"
+import FigureQuatrePiles from "./components/FigureQuatrePiles.vue"
+import LigneDuPremierMars from "./components/LigneDuPremierMars.vue"
+import ReglesInterface from "./components/ReglesInterface.vue"
+import FigureGrilleMaquettes from "./components/FigureGrilleMaquettes.vue"
+import JaimePasOuCaMarche from "./components/JaimePasOuCaMarche.vue"
 
 
 export default {
@@ -124,6 +129,11 @@ export default {
     app.component("FigureAccroches", FigureAccroches);
     app.component("FormulaireTropLong", FormulaireTropLong);
     app.component("FigureEtSi", FigureEtSi);
+    app.component("FigureQuatrePiles", FigureQuatrePiles);
+    app.component("LigneDuPremierMars", LigneDuPremierMars);
+    app.component("ReglesInterface", ReglesInterface);
+    app.component("FigureGrilleMaquettes", FigureGrilleMaquettes);
+    app.component("JaimePasOuCaMarche", JaimePasOuCaMarche);
   }
 }
 

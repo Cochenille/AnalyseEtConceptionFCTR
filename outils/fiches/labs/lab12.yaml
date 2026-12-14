@@ -1,0 +1,130 @@
+# Lab 12 — Le minimum pour le 1er mars (séance 12, 16 décembre 2026)
+# python outils/fiches/generer_fiche.py outils/fiches/labs/lab12.yaml
+
+numero: 12
+fichier: lab12-fiche-priorites.docx
+titre: "Le minimum pour le 1er mars"
+contexte: "Mandat Aventure Saint-Maurice · Prépare l'évaluation 2 et la séance 13 · Travail formatif en équipe"
+objectif: "classer toute votre liste de travail par importance, décider du minimum à livrer le 1er mars, puis transformer des commentaires sur une maquette en problèmes qu'on peut corriger."
+regle: "« Doit », c'est le minimum sans lequel le site ne sert à rien le 1er mars, pas tout ce qui serait bien."
+
+parties:
+  - titre: "Classer la liste de travail"
+    duree: "25 min, en équipe"
+    a_faire: "placez chaque récit de votre liste de travail dans une des quatre piles : Doit, Devrait, Pourrait ou Pas cette fois. Pour chacun, dites pourquoi."
+    besoin: "votre liste de travail (Lab 10, partie 2), vos nouveaux récits (Lab 11, partie 3) et votre compte rendu de la rencontre (Lab 09, liste D)."
+    blocs:
+      - type: liste
+        rangees: 17
+        hauteur: 0.45
+        colonnes:
+          - { titre: "Quel récit ?", aide: "son numéro U et quelques mots", largeur: 2.4 }
+          - { titre: "Quelle pile ?", aide: "Doit, Devrait, Pourrait ou Pas cette fois", largeur: 1.4 }
+          - { titre: "Pourquoi ?", aide: "la décision de Mélanie (D…), une contrainte ou un risque du rapport 1", largeur: 3.3 }
+          - { titre: "Le plan B en attendant", aide: "téléphone, Interac, papier… ou « aucun »", largeur: 2.4 }
+        exemple:
+          - "U2 — les places à jour avec Viator"
+          - "Doit"
+          - "D : « Le 1er mars, absolument : […] les places à jour avec Viator »"
+          - "Aucun : Karine recopie à la main, et les doubles réservations reviennent"
+    cochez:
+      - "Chaque récit de vos Labs 10 et 11 est classé (laissez vides les rangées en trop)"
+      - "Les priorités de Mélanie pour le 1er mars sont toutes dans « Doit » : réserver et payer en ligne, les places à jour avec Viator, en français et en anglais"
+      - "Au moins un récit est dans « Pas cette fois », avec la raison qu'on donnera à Mélanie"
+
+  - titre: "Tracer la ligne du 1er mars"
+    duree: "25 min, en équipe"
+    a_faire: "pour chaque récit « Doit », trouvez la tâche de votre estimation qui le couvre et vérifiez qu'il est dans votre devis. Écrivez ensuite le minimum à livrer, pour Mélanie."
+    besoin: "la partie 1 de cette fiche, votre estimation (Lab 08, partie 1, ou section 5.1 de votre évaluation 2) et votre devis (section 6)."
+    blocs:
+      - type: liste
+        rangees: 6
+        hauteur: 0.5
+        colonnes:
+          - { titre: "Quel récit « Doit » ?", aide: "son numéro U", largeur: 1.6 }
+          - { titre: "Quelle tâche le couvre ?", aide: "le numéro T de votre estimation, ou « aucune »", largeur: 2.6 }
+          - { titre: "Combien d'heures ?", aide: "le chiffre probable de cette tâche", largeur: 1.4 }
+          - { titre: "Est-il dans le devis ?", aide: "oui, ou « non : à ajouter »", largeur: 1.9 }
+          - { titre: "Le plan B si on manque de temps", aide: "ce qu'on enlève de ce récit, sans le perdre", largeur: 2.0 }
+        exemple:
+          - "U1"
+          - "T3 — configurer la réservation et le paiement"
+          - "24 h"
+          - "Oui"
+          - "Le kayak d'abord, la via ferrata une semaine plus tard"
+      - type: texte
+        consigne: "Le minimum à livrer, en trois phrases pour Mélanie, sans jargon : ce qui sera en ligne le 1er mars, ce qui viendra avant le 1er juin, et ce qui attendra (avec quand ou pourquoi). Vous pourrez le reprendre dans les sections 6.4 et 7.1 de l'évaluation 2."
+        lignes: 5
+      - type: texte
+        consigne: "Si la subvention de la MRC est refusée (8 000 $ au lieu de 13 000 $), qu'est-ce qui change dans vos piles ? En deux phrases."
+        lignes: 2
+    cochez:
+      - "Chaque récit « Doit » a sa tâche dans l'estimation, ou vous l'avez ajoutée"
+      - "Le minimum du 1er mars entre dans 8 000 $ : il ne dépend pas de la subvention"
+      - "La décharge est prévue avant le 1er juin, avec son lien envoyé dans la confirmation"
+
+  - titre: "J'aime pas, ou ça marche pas ?"
+    duree: "25 min, en équipe"
+    a_faire: "voici 6 commentaires reçus sur la maquette de la page « Réserver un kayak ». Pour chacun, dites si c'est un goût ou un problème. Réécrivez chaque problème avec la grille."
+    besoin: "la grille des maquettes de la séance 12 (étape 3) et vos réponses copiées de l'activité 2."
+    blocs:
+      - type: liste
+        rangees:
+          - "Karine : « Je le trouve laid, le calendrier. Les jours complets sont en gris pâle, pis les autres en gris un peu moins pâle. »"
+          - "Patrick : « Moi, j'aurais mis une photo de kayak en haut, pas une photo de la rivière. » (Les deux sont de vraies photos de chez nous.)"
+          - "Mélanie : « Je comprends pas : “Sélectionnez votre créneau”. C'est quoi, ça, un créneau ? »"
+          - "Sarah, touriste d'Ottawa, à l'essai : « I clicked English, but the cancellation policy is still in French. »"
+          - "Patrick : « Le vert du bouton est trop foncé à mon goût. » (Le texte blanc du bouton se lit bien.)"
+          - "Karine : « Sur la page kayak, c'est “par personne”. Sur la via ferrata, “par adulte”. Au paiement, “par participant”. »"
+        hauteur: 0.75
+        colonnes:
+          - { titre: "Le commentaire reçu", largeur: 2.8 }
+          - { titre: "Goût ou problème ?", largeur: 1.0 }
+          - { titre: "Le problème réécrit", aide: "qui, à quelle étape, ce qui bloque", largeur: 3.6 }
+          - { titre: "Quel critère ?", aide: "B, O, F, C ou A", largeur: 0.9 }
+          - { titre: "Quelle gravité ?", aide: "bloquant, gênant ou mineur", largeur: 1.1 }
+        exemple:
+          - "Mélanie : « J'aime pas le gros texte sur l'histoire de la falaise en haut. »"
+          - "Problème"
+          - "Une touriste qui arrive sur la page via ferrata, sur son téléphone, doit descendre sous trois paragraphes avant de voir les départs et le bouton."
+          - "O"
+          - "Gênant"
+    cochez:
+      - "Chaque problème réécrit dit qui est dérangé, à quelle étape, et ce qui bloque"
+      - "Pour un goût, la colonne « Le problème réécrit » dit pourquoi ce n'est pas un problème"
+
+  - titre: "Préparer le retour"
+    duree: "5 min, à la fin de la soirée"
+    a_faire: "choisissez le récit qui a fait le plus discuter votre équipe (Doit, ou pas ?). Vous le lirez au début de la séance 13, le 13 janvier."
+    blocs:
+      - type: texte
+        consigne: "Le récit (son numéro U), la pile choisie, et l'argument qui a fait pencher l'équipe, en deux phrases."
+        lignes: 2
+    cochez:
+      - "La fiche est déposée dans l'équipe Teams du cours, ce soir"
+      - "La pile de chaque récit est notée dans votre liste de travail"
+
+aide:
+  - titre: "Les quatre piles"
+    points:
+      - "Doit : prêt le 1er mars, sinon le site ne sert à rien. C'est le minimum, pas tout ce qui serait bien."
+      - "Devrait : important, mais il y a un plan B en attendant. Pour Aventure Saint-Maurice : avant le 1er juin, quand les premiers clients arrivent."
+      - "Pourrait : s'il reste du temps et de l'argent, ou l'année suivante."
+      - "Pas cette fois : on ne le fait pas, et on dit pourquoi à Mélanie (section 4.2 de l'évaluation 2)."
+  - titre: "Trois questions pour classer un récit"
+    points:
+      - "Sans ce récit, le site fait-il encore ce pour quoi on le construit ? Non : c'est un « Doit »."
+      - "En attendant, y a-t-il un plan B (le téléphone, Interac, le papier) ? Oui : « Devrait » ou « Pourrait »."
+      - "Mélanie a-t-elle déjà tranché ? Sa décision passe avant notre avis."
+  - titre: "Ce que Mélanie a dit sur les priorités (rencontre du 25 novembre)"
+    texte: "Le 1er mars, absolument : réserver et payer en ligne, les places à jour avec Viator, en français et en anglais. Avant le 1er juin : la décharge, dont le lien doit partir avec la confirmation. Le reste peut attendre : les cartes-cadeaux (pour la fête des Mères), la liste d'attente, les vidéos. Et elle ne veut pas que le 1er mars dépende de la subvention."
+  - titre: "La grille des maquettes"
+    points:
+      - "B — Le besoin : peut-on faire le récit jusqu'au bout ? Ses critères d'acceptation sont-ils respectés ?"
+      - "O — L'organisation : ce que la personne cherche est-il en premier, dans l'ordre où elle en a besoin ?"
+      - "F — La facilité : sait-on où on est, quoi faire, et quoi faire quand ça ne marche pas ? Les mots sont-ils ceux du client ?"
+      - "C — La cohérence : les mêmes choses ont-elles le même nom et la même apparence partout ?"
+      - "A — L'accessibilité : tout le monde peut-il lire et utiliser l'écran ? Contraste, taille, texte des boutons."
+      - "Gravité : bloquant (la personne ne peut pas finir), gênant (elle finit, mais perd du temps ou doit deviner), mineur (un détail)."
+  - titre: "Un goût ou un problème ?"
+    texte: "Pouvez-vous dire qui ça dérange, à quelle étape, et ce que ça lui coûte ? Oui : c'est un problème. Non : c'est un goût, on le note sans le corriger. Attention aux pièges : un commentaire qui commence par « je trouve ça laid » peut cacher un vrai problème, et ce que Mélanie a déjà décidé (le vert forêt, les vraies photos) n'est plus un goût, c'est une exigence."
